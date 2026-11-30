@@ -3,7 +3,7 @@ title: "¿Cuál es la mejor agencia de diseño UX para una startup fintech en 20
 seoTitle: "Agencias de diseño fintech: a quién contratar en 2026"
 description: "La mejor agencia de diseño UX para una startup fintech es la que ya entregó flujos de dinero y verificación. Comparamos 7 y para qué es ideal cada una."
 pubDate: 2026-11-09
-updatedDate: 2026-11-16
+updatedDate: 2026-11-30
 author: "Dani Bottaro"
 category: "Estrategia de UX"
 heroImage: "../../assets/journal/ux-design-for-fintech-startups/money-transfer-app.jpg"
@@ -41,7 +41,15 @@ Tres cosas que un socio de diseño fintech debería sacar en la primera llamada:
 
 Los productos regulados tardan más en diseñarse porque las revisiones legales suman rondas. En [cuánto tiempo lleva diseñar un MVP SaaS](/es/blog/cuanto-tiempo-lleva-disenar-un-mvp-saas/) contamos dónde se va ese tiempo.
 
-## ¿Qué buscar al contratar diseñadores fintech?
+## ¿Cómo contratar diseñadores fintech?
+
+Primero elige el modelo y después evalúa el portafolio. Hay tres formas de contratar diseñadores fintech, y la correcta depende de cuánto trabajo de diseño tienes y de qué tan rápido lo necesitas:
+
+- **Una agencia de diseño UX** empieza rápido y suma investigación, UX, UI y design systems en un solo equipo. Encaja con una fintech en etapa seed que tiene un primer producto complejo o que no tiene a nadie en el equipo para dirigir el diseño.
+- **Un diseñador freelance** encaja con un flujo pequeño y bien delimitado, cuando un founder tiene criterio de producto y tiempo para dirigir el trabajo. El riesgo es la continuidad: si se ocupa con otra cosa o se va, el contexto se va con él.
+- **Un diseñador interno** encaja cuando el trabajo de diseño es continuo y la dirección del producto está clara, normalmente desde la Serie A. Contratar lleva meses, así que muchos equipos mantienen una agencia en paralelo mientras se integra la primera persona.
+
+### ¿Qué pedir en el portafolio de un diseñador fintech?
 
 Ya sea que contrates una agencia, un freelancer o tu primer diseñador interno, las mismas señales separan a quienes entregaron productos fintech de quienes solo dibujaron pantallas con aspecto fintech. Busca:
 

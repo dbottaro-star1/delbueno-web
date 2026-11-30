@@ -56,6 +56,8 @@ Si ubicas las acciones del agente según esos dos ejes, el diseño casi se escri
 
 El fiasco de los reembolsos estaba de lleno en esa última casilla y se diseñó como si perteneciera a la primera. Ese desajuste es el error más común, y el más caro, en los productos con agentes hoy.
 
+Si estás diseñando un [flujo de aprobación para agentes de IA](/es/blog/agentes-de-ia-para-flujos-internos/) en los procesos internos de tu equipo, nuestra guía sobre agentes internos explica qué debería mostrar cada pedido de aprobación y cómo quitar la aprobación un tipo de acción a la vez.
+
 ## Patrones que generan confianza sin frenar al agente
 
 La fricción no es tu única palanca. Unos cuantos patrones mantienen a las personas tranquilas mientras el agente sigue avanzando.

@@ -59,7 +59,7 @@ People need to know what is happening and whether an action finished as intended
 
 ### **Helpful empty states, progress, and errors**
 
-Empty states should say why the view is empty and what to do next. Long operations should show steps, not a spinner. Error messages should say what happened, why it likely happened, and one safe next step. When these basics are in place, the platform feels dependable and **developer tool UX** supports flow.
+Empty states should say why the view is empty and what to do next. Long operations should show steps, not a spinner. Error messages should say what happened, why it likely happened, and one safe next step. When these basics are in place, the platform feels dependable and **developer tool UX** supports flow. The same goes for notifications: if every event pages someone, engineers stop reading them, so see our guide to [alert fatigue UX](/alert-fatigue-ux-design/) for a test every alert should pass.
 
 ## **Patterns that solve common DevOps pain**
 
@@ -67,7 +67,7 @@ Patterns help teams ship improvements without a rewrite.
 
 ### **A clear path to green**
 
-Map the journey from red to green for build, test, and deploy. Place that journey at the top of the relevant views. Show current state, the first blocker, and a single next step. This is a classic **DevOps UX design** pattern that reduces time to resolution.
+Map the journey from red to green for build, test, and deploy. Place that journey at the top of the relevant views. Show current state, the first blocker, and a single next step. This is a classic **DevOps UX design** pattern that reduces time to resolution. For overview screens that have to show state, drivers and the next action at a glance, see our [UX principles for complex SaaS dashboards](/complex-ux-design/).
 
 ### **One command start and a guided mode**
 

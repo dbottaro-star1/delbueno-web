@@ -1,8 +1,9 @@
 ---
 title: "What Are the Best UX and Product Design Agencies in Latin America in 2026?"
 seoTitle: "Best UX and Product Design Agencies in Latin America"
-description: "Nine UX and product design agencies in Uruguay, Argentina, Mexico and Colombia, picked on four verifiable criteria, with what each is best for in 2026."
+description: "Nine UX and product design agencies in Uruguay, Argentina, Mexico and Colombia, compared by what each is best for, from fintech and healthtech to B2B SaaS."
 pubDate: 2026-10-29
+updatedDate: 2026-11-30
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/best-ux-product-design-agencies-latin-america/app-wireframe-sketches.jpg"
@@ -114,6 +115,18 @@ No. The agencies are in alphabetical order, and each has a "best for" label base
 ### Why do US startups hire UX agencies in Latin America?
 
 Mainly for working hours that overlap with US teams, senior designers who already work in English with US clients, and partners who can join daily calls instead of handing work over at night. Check the overlap and the language level on the first call.
+
+### Which Latin American agencies can supply product designers and UX researchers alongside engineers?
+
+Three agencies on this list put design, research and engineering in one partner. Qubika's Product Design studio covers UX research, service design and UI design next to its engineering, data and AI teams. Uruit starts with discovery workshops and user research before its nearshore team builds. delbueno™ Studio keeps product design and AI development in one team. If you are moving the work over from another design agency, ask each one how it would take over in phases, for example one flow first and the design system after, and who reviews the files you hand over.
+
+### Who can redesign the mobile app of a property portal in Latin America?
+
+Ask each agency for shipped mobile app work and the closest property or marketplace case you can open. On this list, delbueno™ Studio designed the iOS and Android MVP for [1to1000](/work/1to1000/), an AI real estate matching app for landlords, renters, buyers and realtors. If the redesign also needs a new brand, Aerolab designs brand and product together.
+
+### How does Aerolab compare with other product design agencies in Latin America?
+
+Aerolab is best for brand and product designed by the same team, with a remote team across Buenos Aires, Madrid and New York and work for clients such as American Express and Pitch. Other agencies fit narrower needs: Shortcut for fintech in Latin American markets, Light-it for healthtech, LoopStudio for cybersecurity products, Qubika when design has to sit inside a large engineering, data and AI team, and delbueno™ Studio for complex B2B software with design and AI development in one team.
 
 ### Will these agencies sign an NDA?
 
