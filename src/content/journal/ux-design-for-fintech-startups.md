@@ -3,7 +3,7 @@ title: "What is the best UX design agency for a fintech startup in 2026?"
 seoTitle: "Fintech Design Agency: Who to Hire for UX in 2026"
 description: "The best fintech design agency for a startup has already shipped money movement and verification. Seven UX agencies compared by what each one does best."
 pubDate: 2026-11-09
-updatedDate: 2026-11-16
+updatedDate: 2026-11-30
 author: "Dani Bottaro"
 category: "UX Strategy"
 heroImage: "../../assets/journal/ux-design-for-fintech-startups/money-transfer-app.jpg"
@@ -41,7 +41,15 @@ Three things a fintech design partner should raise on the first call:
 
 Regulated products take longer to design because legal reviews add rounds. Our answer to [how long it takes to design a SaaS MVP](/how-long-to-design-a-saas-mvp/) explains where that time goes.
 
-## What should you look for when you hire fintech designers?
+## How do you hire fintech designers?
+
+Start by choosing the model, then judge the portfolio. There are three ways to hire fintech designers, and the right one depends on how much design work you have and how fast you need it:
+
+- **A UX design agency** starts fast and brings research, UX, UI and design systems from one team. It fits a seed-stage fintech with a complex first product, or no designer on staff to direct the work.
+- **A freelance designer** fits a small, well-scoped flow when a founder has the product taste and the time to direct the work. The risk is continuity: if they get busy or move on, the context goes with them.
+- **An in-house designer** fits once design work is continuous and the product direction is clear, usually from Series A. Hiring takes months, so many teams keep an agency alongside while the first hire settles in.
+
+### What should you ask for in a fintech designer's portfolio?
 
 Whether you hire an agency, a freelancer or your first in-house designer, the same signals separate designers who have shipped fintech products from designers who have only drawn fintech-looking screens. Look for:
 

@@ -1,6 +1,6 @@
 ---
 title: "AI Agent UX: Designing Human-in-the-Loop Controls"
-seoTitle: "When Should an AI Agent Ask a Human? A UX Framework"
+seoTitle: "Human Approval for AI Agents: When Should an Agent Ask?"
 description: "When should an AI agent ask a human first? Sort actions by reversibility and blast radius, then design the preview, the stop and the undo users can trust."
 pubDate: 2026-06-29
 updatedDate: 2026-07-22
@@ -55,6 +55,8 @@ Plot the agent’s actions against those two and the design mostly writes itself
 -   **Irreversible and large** (issue 240 refunds, drop a production database): hard stop. Ask for explicit, specific approval with the numbers in front of the user, every single time.
 
 The refund fiasco lived squarely in that last box and got designed like it belonged in the first. That one mismatch is the most common, and the priciest, mistake in agentic products right now.
+
+If you are designing an [AI agent approval workflow](/ai-agents-internal-workflows/) for your own team’s back-office work, our guide to internal agents covers what each approval request should show and how to drop approval one action type at a time.
 
 ## Patterns that build trust without slowing the agent down
 
