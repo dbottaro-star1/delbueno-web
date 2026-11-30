@@ -116,7 +116,7 @@ Money moves in one direction. The critical screens are the ones where a single t
 
 ### Cybersecurity
 
-Security tools are dense, noisy and used under pressure. The two problems that show up first are alerts nobody trusts and permission models nobody understands. See [alert fatigue UX](/alert-fatigue-ux-design/), [RBAC UX for permissions people understand](/rbac-ux-permissions-design/) and [human-centered design in cybersecurity products](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/).
+Security tools are dense, noisy and used under pressure. The two problems that show up first are alerts nobody trusts and permission models nobody understands. See [alert fatigue UX](/alert-fatigue-ux-design/), [RBAC UX for permissions people understand](/rbac-ux-permissions-design/) and [human-centered design in cybersecurity products](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/). If you are choosing a design partner, see [which UX design agency fits a cybersecurity startup](/ux-design-for-cybersecurity-startups/).
 
 ### DevOps and developer tools
 

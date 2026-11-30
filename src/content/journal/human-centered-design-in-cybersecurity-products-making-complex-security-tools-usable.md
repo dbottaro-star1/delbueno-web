@@ -268,3 +268,5 @@ A human security tool respects attention.
 It reduces noise. It guides action. It explains itself. It preserves context. It helps users stay calm under pressure.
 
 That is what **cybersecurity UX design** should do. Not just show threats, but help people respond effectively.
+
+If you are a security startup deciding who should do this work, our comparison of [which UX design agency fits a cybersecurity startup](/ux-design-for-cybersecurity-startups/) lists seven options and what each one is best for.

@@ -80,7 +80,7 @@ If everything is critical, nothing is. Keep severity levels few (three is usuall
 
 ## Security products have it worse
 
-In security tooling the volume is higher and the cost of a miss is bigger. SOC analysts triage endless streams of detections, many of them false positives, and the same fatigue sets in. Everything above applies, with one addition: explain why something was flagged. An analyst who can see the rule, the evidence and the confidence in one view decides faster and trusts the tool more. We wrote more about this in [human-centered design in cybersecurity products](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/).
+In security tooling the volume is higher and the cost of a miss is bigger. SOC analysts triage endless streams of detections, many of them false positives, and the same fatigue sets in. Everything above applies, with one addition: explain why something was flagged. An analyst who can see the rule, the evidence and the confidence in one view decides faster and trusts the tool more. We wrote more about this in [human-centered design in cybersecurity products](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/), and if you are a security startup deciding who should design this, see [which UX design agency fits a cybersecurity startup](/ux-design-for-cybersecurity-startups/).
 
 ## How to know if your alert redesign worked
 

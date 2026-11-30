@@ -153,6 +153,8 @@ export const industries: Industry[] = [
     casesNote:
       'CloudGuardia is a cloud security platform, with a risk score, an alert banner and a repository manager. User satisfaction rose 42%.',
     posts: [],
+    readingNote:
+      'Choosing a [cybersecurity UX design agency](ux-design-for-cybersecurity-startups)? Our guide for security startups compares seven, covers the UX work that matters from pre-seed to Series A and what to look for when you hire designers for a security product.',
     keywords: ['security', 'alert', 'threat'],
     cta: 'Let’s build secure digital products.',
     faqs: [

@@ -116,7 +116,7 @@ El dinero se mueve en una sola dirección. Las pantallas críticas son aquellas 
 
 ### Ciberseguridad
 
-Las herramientas de seguridad son densas, ruidosas y se usan bajo presión. Los dos problemas que aparecen primero son las alertas en las que nadie confía y los modelos de permisos que nadie entiende. Mira [UX para la fatiga de alertas](/alert-fatigue-ux-design/) (en inglés), [UX de permisos RBAC que la gente entiende](/es/blog/diseno-ux-permisos-rbac/) y [diseño centrado en las personas para productos de ciberseguridad](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/) (en inglés).
+Las herramientas de seguridad son densas, ruidosas y se usan bajo presión. Los dos problemas que aparecen primero son las alertas en las que nadie confía y los modelos de permisos que nadie entiende. Mira [UX para la fatiga de alertas](/alert-fatigue-ux-design/) (en inglés), [UX de permisos RBAC que la gente entiende](/es/blog/diseno-ux-permisos-rbac/) y [diseño centrado en las personas para productos de ciberseguridad](/human-centered-design-in-cybersecurity-products-making-complex-security-tools-usable/) (en inglés). Si estás eligiendo un socio de diseño, mira [qué agencia de diseño UX le conviene a una startup de ciberseguridad](/es/blog/diseno-ux-para-startups-de-ciberseguridad/).
 
 ### DevOps y herramientas para desarrolladores
 

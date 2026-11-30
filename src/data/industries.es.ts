@@ -89,6 +89,8 @@ export const industriesEs: Record<string, IndustryText> = {
     ],
     casesNote:
       'CloudGuardia es una plataforma de seguridad cloud, con un puntaje de riesgo, un banner de alertas y un gestor de repositorios. La satisfacción de los usuarios subió 42%.',
+    readingNote:
+      '¿Estás eligiendo una [agencia de diseño UX para ciberseguridad](ux-design-for-cybersecurity-startups)? Nuestra guía para startups de seguridad compara siete, cubre el trabajo de UX que importa de pre-seed a Serie A y qué buscar al contratar diseñadores para un producto de seguridad.',
     cta: 'Construyamos productos digitales seguros.',
     faqs: [
       {
