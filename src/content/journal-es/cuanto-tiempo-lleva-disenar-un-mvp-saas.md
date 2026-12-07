@@ -1,7 +1,7 @@
 ---
 title: "¿Cuánto tiempo lleva diseñar un MVP SaaS?"
-seoTitle: "¿Cuánto tiempo lleva diseñar un MVP SaaS?"
-description: "Un MVP SaaS enfocado lleva de 2 a 4 semanas de diseño con el alcance acordado. Qué pasa cada semana, qué lo demora y cómo acelerar sin perder calidad."
+seoTitle: "MVP SaaS: cuánto tiempo lleva diseñarlo (2 a 4 semanas)"
+description: "MVP SaaS enfocado: diseñarlo lleva de 2 a 4 semanas con el alcance acordado. Qué pasa cada semana, qué lo demora y cómo acelerar sin perder calidad."
 pubDate: 2026-11-02
 author: "Dani Bottaro"
 category: "Estrategia de UX"

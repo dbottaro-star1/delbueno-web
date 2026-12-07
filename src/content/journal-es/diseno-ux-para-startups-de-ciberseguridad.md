@@ -26,7 +26,7 @@ Hay cuatro superficies que aparecen en casi todos los productos de seguridad, y 
 
 1. **La cola de alertas.** Las alertas que necesitan a una persona tienen que verse distintas de las notificaciones, y la severidad tiene que significar algo. Si no, los analistas dejan de mirar, y así empieza la [fatiga de alertas](/alert-fatigue-ux-design/) (en inglés).
 2. **La vista de investigación.** La línea de tiempo, la evidencia y la siguiente acción lado a lado, para que nadie tenga que reconstruir el contexto entre cinco pestañas.
-3. **El dashboard de riesgo.** Una pantalla que le dice a un CISO si todo está en orden, con un camino hacia el detalle que necesita el analista. Casi todo el trabajo es decidir qué dejar afuera (mira [por qué los dashboards SaaS se vuelven confusos](/es/blog/ux-dashboards-saas-complejos/)).
+3. **El dashboard de riesgo.** Una pantalla que le dice a un CISO si todo está en orden, con un camino hacia el detalle que necesita el analista. Casi todo el trabajo es decidir qué dejar afuera (mira cómo diseñar [dashboards SaaS complejos](/es/blog/ux-dashboards-saas-complejos/) con claridad).
 4. **Políticas y permisos.** Quién puede cambiar una regla y quién puede ver qué datos. Casi todos los equipos empiezan con una matriz de permisos, pero los administradores necesitan ver por qué alguien tiene acceso, no solo una grilla de casillas. Lo explicamos en [UX de permisos RBAC que la gente entiende](/es/blog/diseno-ux-permisos-rbac/).
 
 Después está la prueba en sí. Los compradores de seguridad prueban antes de firmar, así que el camino desde conectar una fuente de datos hasta el primer hallazgo útil es tu flujo de activación.
@@ -92,7 +92,7 @@ Fuselab Creative es una agencia de UX y UI en McLean, Virginia. Su [página de c
 
 ### Viget: ideal para la estrategia de producto antes de una gran expansión
 
-Viget es una agencia de producto digital de EE. UU. Para [SnapAttack](https://www.viget.com/work/snapattack-cybersecurity), una startup de ciberseguridad con inversión de capital de riesgo, hizo investigación con los fundadores y con clientes y entregó un plan de nuevas funciones, un design system y conceptos de dashboard. Para [AppOmni](https://www.viget.com/work/appomni-product-design), rediseñó el producto después de su Serie C.
+Viget es una agencia de producto digital de EE. UU. Para [SnapAttack](https://www.viget.com/work/archive/snapattack-cybersecurity), una startup de ciberseguridad con inversión de capital de riesgo, hizo investigación con los fundadores y con clientes y entregó un plan de nuevas funciones, un design system y conceptos de dashboard. Para [AppOmni](https://www.viget.com/work/archive/appomni-product-design), rediseñó el producto después de su Serie C.
 
 ### Eleken: ideal para MVPs de seguridad en etapa seed con un diseñador integrado
 

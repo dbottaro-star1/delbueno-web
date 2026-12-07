@@ -67,7 +67,7 @@ Patterns help teams ship improvements without a rewrite.
 
 ### **A clear path to green**
 
-Map the journey from red to green for build, test, and deploy. Place that journey at the top of the relevant views. Show current state, the first blocker, and a single next step. This is a classic **DevOps UX design** pattern that reduces time to resolution. For overview screens that have to show state, drivers and the next action at a glance, see our [UX principles for complex SaaS dashboards](/complex-ux-design/).
+Map the journey from red to green for build, test, and deploy. Place that journey at the top of the relevant views. Show current state, the first blocker, and a single next step. This is a classic **DevOps UX design** pattern that reduces time to resolution. For overview screens that have to show state, drivers and the next action at a glance, see our UX principles for [complex SaaS dashboards](/complex-ux-design/).
 
 ### **One command start and a guided mode**
 

@@ -233,6 +233,8 @@ export const services: Service[] = [
     },
     cases: ['flapz', 'uleadz', 'vzari', 'toyota'],
     reading: ['web-design-for-startups', 'website-redesign', 'significance-of-page-speed-and-performance'],
+    readingNote:
+      'Planning a launch site? Our guide to [web design for startups](web-design-for-startups) covers the pages it needs, what design and development include, and how to choose between Webflow, Framer and custom code.',
     faqs: [
       {
         q: 'Which platforms do you build on?',

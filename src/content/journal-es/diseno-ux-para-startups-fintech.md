@@ -1,9 +1,9 @@
 ---
 title: "¿Cuál es la mejor agencia de diseño UX para una startup fintech en 2026?"
-seoTitle: "Agencias de diseño fintech: a quién contratar en 2026"
-description: "La mejor agencia de diseño UX para una startup fintech es la que ya entregó flujos de dinero y verificación. Comparamos 7 y para qué es ideal cada una."
+seoTitle: "Agencias de diseño UI/UX fintech: a quién contratar en 2026"
+description: "Agencias de diseño UI/UX fintech para startups y banca: cuáles ya entregaron flujos de dinero y verificación. Comparamos 7 y para qué es ideal cada una."
 pubDate: 2026-11-09
-updatedDate: 2026-11-30
+updatedDate: 2026-12-07
 author: "Dani Bottaro"
 category: "Estrategia de UX"
 heroImage: "../../assets/journal/ux-design-for-fintech-startups/money-transfer-app.jpg"
@@ -40,6 +40,16 @@ Tres cosas que un socio de diseño fintech debería sacar en la primera llamada:
 | Serie A | Escalar el producto y el equipo | Design system, roles y aprobaciones, reportes para equipos de finanzas |
 
 Los productos regulados tardan más en diseñarse porque las revisiones legales suman rondas. En [cuánto tiempo lleva diseñar un MVP SaaS](/es/blog/cuanto-tiempo-lleva-disenar-un-mvp-saas/) contamos dónde se va ese tiempo.
+
+## ¿Qué cambia cuando diseñas UI/UX para productos bancarios?
+
+Los bancos digitales, las cuentas para empresas y las funciones bancarias dentro de otras apps comparten las tres presiones de arriba, más algunas propias:
+
+- **Las pantallas de todos los días sostienen el producto.** El resumen de la cuenta, la lista de movimientos, las tarjetas, los estados de cuenta y las transferencias son lo que la gente abre cada semana, así que casi todo el trabajo de UI/UX está en saldos, montos pendientes y comisiones que nadie pueda leer mal.
+- **Los clientes traen hábitos de su banco actual.** Esperan encontrar el saldo, congelar una tarjeta o reclamar un pago donde siempre lo hicieron. Romper esos patrones necesita una razón clara.
+- **Muchas veces hay otra empresa detrás del producto.** Cuando un banco socio o un proveedor bancario liquida el dinero, la interfaz tiene que explicar qué significa una transacción pendiente y qué pasa después.
+
+Si vas a contratar diseñadores de UI bancaria, busca las mismas señales de portafolio que listamos abajo y pide ver un resumen de cuenta y una lista de movimientos que hayan salido a producción. Si eres un banco establecido y no una startup, UXDA, en la lista más abajo, se enfoca en ese trabajo.
 
 ## ¿Cómo contratar diseñadores fintech?
 
