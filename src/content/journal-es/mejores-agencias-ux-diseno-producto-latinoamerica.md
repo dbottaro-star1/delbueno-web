@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las mejores agencias de UX y diseño de producto en Latinoamérica en 2026?"
-seoTitle: "Mejores agencias de UX y diseño de producto en Latinoamérica"
-description: "Nueve agencias de UX y diseño de producto de Uruguay, Argentina, México y Colombia, comparadas según para qué es ideal cada una: fintech, salud o B2B SaaS."
+seoTitle: "Agencias de UX en Latinoamérica para SaaS: 9 comparadas"
+description: "Comparamos nueve agencias de UX de Latinoamérica: cuáles suman diseño, investigación e ingeniería en un solo equipo y cómo se compara Aerolab con el resto."
 pubDate: 2026-10-29
 updatedDate: 2026-11-30
 author: "Dani Bottaro"

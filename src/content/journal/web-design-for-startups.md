@@ -3,7 +3,7 @@ title: "Startup web design: what does a launch website need in 2026?"
 seoTitle: "Startup Web Design: What a Launch Website Needs"
 description: "Web design for startups in 2026: the pages a launch website needs, clear messaging, conversion basics, AI search readiness, and Webflow vs Framer vs code."
 pubDate: 2026-10-23
-updatedDate: 2026-11-02
+updatedDate: 2026-12-07
 author: "Dani Bottaro"
 category: "Web Design"
 heroImage: "../../assets/journal/web-design-for-startups/wireframe-sketches.jpg"
@@ -44,6 +44,17 @@ A short set of pages, each with one job. These are the ones most launch websites
 - **Privacy policy and terms.**
 
 Add a security page if you sell to enterprises, docs if you build for developers, and a blog or changelog once you can keep it updated.
+
+## What does web design and development for a startup include?
+
+The pages are the visible part. Behind them, a launch project usually covers four kinds of work, and a quote should say which ones it includes:
+
+- **Design:** the messaging and page structure, wireframes, the visual design, and a small set of reusable components so new pages stay consistent. Every layout is designed for phone, tablet and desktop.
+- **Development:** building the site on the platform you chose, setting up the CMS so your team can edit pages and posts without a developer, and connecting forms to your inbox or CRM.
+- **Technical SEO:** a unique title and meta description on every page, structured data, a sitemap, llms.txt, and redirects from any old URLs.
+- **Launch and handover:** speed checks against Core Web Vitals, tests on real phones and tablets, analytics events, and a walkthrough so your team can run the site alone.
+
+A design-only quote leaves the build to you, and a build-only quote leaves the messaging to you. Copywriting, product screenshots and illustrations are where scopes differ most, so ask about them by name.
 
 ## How do you get the messaging right before the design?
 

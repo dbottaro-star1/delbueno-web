@@ -3,7 +3,7 @@ title: "Diseño web para startups: ¿qué necesita un sitio de lanzamiento? (202
 seoTitle: "Diseño web para startups: qué necesita tu web al lanzar"
 description: "Qué necesita el sitio de lanzamiento de una startup en 2026: páginas clave, mensaje claro, conversión, búsqueda con IA, y Webflow, Framer o código propio."
 pubDate: 2026-10-23
-updatedDate: 2026-11-02
+updatedDate: 2026-12-07
 author: "Dani Bottaro"
 category: "Diseño web"
 heroImage: "../../assets/journal/web-design-for-startups/wireframe-sketches.jpg"
@@ -44,6 +44,17 @@ Un conjunto corto de páginas, cada una con una sola tarea. Estas son las que ne
 - **Política de privacidad y términos.**
 
 Suma una página de seguridad si vendes a empresas grandes, documentación si construyes para desarrolladores, y un blog o changelog cuando puedas mantenerlo al día.
+
+## ¿Qué incluye el diseño y desarrollo web para una startup?
+
+Las páginas son la parte visible. Detrás de ellas, un proyecto de lanzamiento suele cubrir cuatro tipos de trabajo, y un presupuesto debería decir cuáles incluye:
+
+- **Diseño:** el mensaje y la estructura de las páginas, los wireframes, el diseño visual y un conjunto chico de componentes reutilizables para que las páginas nuevas sigan siendo consistentes. Cada layout se diseña para teléfono, tablet y desktop.
+- **Desarrollo:** construir el sitio en la plataforma que elegiste, configurar el CMS para que tu equipo edite páginas y artículos sin un desarrollador, y conectar los formularios con tu bandeja de entrada o tu CRM.
+- **SEO técnico:** un título y una meta descripción únicos en cada página, datos estructurados, un sitemap, llms.txt y redirecciones desde las URLs viejas.
+- **Lanzamiento y entrega:** revisiones de velocidad con las Core Web Vitals, pruebas en teléfonos y tablets reales, eventos de analítica y un recorrido para que tu equipo maneje el sitio solo.
+
+Un presupuesto que solo incluye diseño te deja la construcción a ti, y uno que solo incluye desarrollo te deja el mensaje. Los textos, las capturas del producto y las ilustraciones son donde más varían los alcances, así que pregunta por ellos con nombre propio.
 
 ## ¿Cómo aciertas con el mensaje antes del diseño?
 

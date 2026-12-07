@@ -26,7 +26,7 @@ Four surfaces show up in almost every security product, and buyers judge them du
 
 1. **The alert queue.** Alerts that need a human have to look different from notifications, and severity has to mean something. Otherwise analysts stop looking, which is how [alert fatigue](/alert-fatigue-ux-design/) starts.
 2. **The investigation view.** The timeline, the evidence and the next action side by side, so analysts are not rebuilding context across five tabs.
-3. **The risk dashboard.** One screen that tells a CISO whether things are fine, with a path down to analyst detail. Most of the work is deciding what to leave out (see [why SaaS dashboards get confusing](/complex-ux-design/)).
+3. **The risk dashboard.** One screen that tells a CISO whether things are fine, with a path down to analyst detail. Most of the work is deciding what to leave out (see how to design [complex SaaS dashboards](/complex-ux-design/) for clarity).
 4. **Policies and permissions.** Who can change a rule, who can see which data. A permission matrix UI is where most teams start, but admins need to see why someone has access, not only a grid of checkboxes. See [RBAC UX for permissions people understand](/rbac-ux-permissions-design/).
 
 Then there is the trial itself. Security buyers test before they sign, so the path from connecting a data source to the first useful finding is your activation flow.
@@ -92,7 +92,7 @@ Fuselab Creative is a UX and UI agency in McLean, Virginia. Its [cybersecurity p
 
 ### Viget: best for product strategy before a major expansion
 
-Viget is a US digital product agency. For [SnapAttack](https://www.viget.com/work/snapattack-cybersecurity), a venture-funded cybersecurity startup, it ran research with founders and customers and delivered a feature blueprint, a design system and dashboard concepts. For [AppOmni](https://www.viget.com/work/appomni-product-design), it redesigned the product after its Series C.
+Viget is a US digital product agency. For [SnapAttack](https://www.viget.com/work/archive/snapattack-cybersecurity), a venture-funded cybersecurity startup, it ran research with founders and customers and delivered a feature blueprint, a design system and dashboard concepts. For [AppOmni](https://www.viget.com/work/archive/appomni-product-design), it redesigned the product after its Series C.
 
 ### Eleken: best for seed-stage security MVPs with an embedded designer
 
