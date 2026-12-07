@@ -89,7 +89,7 @@ The platform matters less than what you put on it. Heavy videos, oversized image
 
 ## What should an agency deliver, whichever platform you choose?
 
-Ask for the messaging and page copy, responsive layouts, a component library your team can reuse, the CMS structure, technical SEO (redirects, structured data, sitemap), analytics events, a short editing guide and a recorded handover. You should own the account, the domain and the content from day one.
+Ask for the messaging and page copy, responsive layouts, a component library your team can reuse, the CMS structure, technical SEO (redirects, structured data, sitemap), analytics events, a short editing guide and a recorded handover. You should own the account, the domain and the content from day one. If you are an AI startup comparing agencies, our shortlist of [web design agencies for AI startups](/best-web-design-agencies-ai-startups/) shows what each one is best for.
 
 If you are weighing a Webflow, Framer or custom build, our [web design service](/services/web-design/) covers all three, and we will tell you which one fits your team before we start. Not sure yet? [Book a call](/contact/).
 
