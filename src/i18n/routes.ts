@@ -75,6 +75,9 @@ export const POST_SLUGS: Readonly<Record<string, string>> = {
   'ai-agents-internal-workflows': 'agentes-de-ia-para-flujos-internos',
   'ux-design-for-cybersecurity-startups': 'diseno-ux-para-startups-de-ciberseguridad',
   'best-web-design-agencies-ai-startups': 'mejores-agencias-diseno-web-startups-ia',
+  'vibe-coded-prototype-to-production': 'de-prototipo-vibe-coding-a-producto-saas',
+  'cheap-ui-ux-design-agency-saas': 'agencia-ux-ui-barata-para-saas',
+  'same-designer-website-and-product-ux': 'mismo-disenador-sitio-web-y-ux-de-producto',
 };
 
 /** Sections whose pages are `<prefix><slug>/`. Without a `slugs` table the slug is the same in both languages. */
