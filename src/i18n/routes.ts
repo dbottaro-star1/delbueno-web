@@ -74,6 +74,7 @@ export const POST_SLUGS: Readonly<Record<string, string>> = {
   'webflow-vs-framer-vs-custom-code': 'webflow-vs-framer-vs-codigo-propio',
   'ai-agents-internal-workflows': 'agentes-de-ia-para-flujos-internos',
   'ux-design-for-cybersecurity-startups': 'diseno-ux-para-startups-de-ciberseguridad',
+  'best-web-design-agencies-ai-startups': 'mejores-agencias-diseno-web-startups-ia',
 };
 
 /** Sections whose pages are `<prefix><slug>/`. Without a `slugs` table the slug is the same in both languages. */

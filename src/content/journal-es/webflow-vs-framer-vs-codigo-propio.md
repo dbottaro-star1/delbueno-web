@@ -89,7 +89,7 @@ La plataforma importa menos que lo que pones encima. Los videos pesados, las im�
 
 ## ¿Qué debería entregarte una agencia, elijas la plataforma que elijas?
 
-Pide el mensaje y los textos de cada página, diseños que funcionen en todas las pantallas, una librería de componentes que tu equipo pueda reutilizar, la estructura del CMS, el SEO técnico (redirecciones, datos estructurados, sitemap), los eventos de analítica, una guía corta de edición y una entrega grabada. La cuenta, el dominio y el contenido tienen que ser tuyos desde el primer día.
+Pide el mensaje y los textos de cada página, diseños que funcionen en todas las pantallas, una librería de componentes que tu equipo pueda reutilizar, la estructura del CMS, el SEO técnico (redirecciones, datos estructurados, sitemap), los eventos de analítica, una guía corta de edición y una entrega grabada. La cuenta, el dominio y el contenido tienen que ser tuyos desde el primer día. Si tienes una startup de IA y estás comparando agencias, nuestra lista de [agencias de diseño web para startups de IA](/es/blog/mejores-agencias-diseno-web-startups-ia/) muestra para qué es ideal cada una.
 
 Si buscas una agencia de diseño y desarrollo web para startups que trabaje con Webflow, Framer o código propio, en Uruguay o en cualquier parte de Latinoamérica, nuestro [servicio de diseño web](/es/servicios/diseno-web/) cubre las tres, y te decimos cuál le conviene a tu equipo antes de empezar. Trabajamos desde Punta del Este en horario de Estados Unidos. ¿Todavía no lo tienes claro? [Escríbenos](/es/contacto/).
 
