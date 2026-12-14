@@ -57,7 +57,7 @@ Leaderboards change every few months. Run your own evaluation set through two or
 
 Retrieval augmented generation (RAG) means your system first looks up the relevant pieces of your own data (help articles, contracts, past tickets) and hands them to the model with the question, so it answers from that material instead of from memory.
 
-You need it when answers must come from your content, that content changes often, or users need a source they can check, which covers most B2B products. What matters is unglamorous: clean documents, sensible chunking, permissions so people only retrieve what they may see, and a visible source for every answer. Bad retrieval looks exactly like a bad model, so test it on its own.
+You need it when answers must come from your content, that content changes often, or users need a source they can check, which covers most B2B products. What matters is unglamorous: clean documents, sensible chunking, permissions so people only retrieve what they may see, and a visible source for every answer. Bad retrieval looks exactly like a bad model, so test it on its own. Our founder's guide to [what RAG is and when your product needs it](/rag-explained-for-founders/) compares it with long context, fine-tuning and plain search.
 
 ![Laptop on a desk showing lines of code in a dark editor](../../assets/journal/how-to-build-an-ai-mvp/code-laptop.jpg)
 
