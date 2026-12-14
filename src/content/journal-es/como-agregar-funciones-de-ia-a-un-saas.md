@@ -61,7 +61,7 @@ Repasamos los patrones de fondo en nuestra guía de [diseño de producto AI-firs
 
 ## ¿Qué hace que la búsqueda con IA funcione dentro de un producto B2B?
 
-Recuperación, permisos y fuentes, en ese orden. La búsqueda con IA (muchas veces construida con generación aumentada por recuperación, o RAG) encuentra las partes relevantes de tu contenido y hace que el modelo responda a partir de ellas. Si la recuperación trae el documento equivocado, la respuesta va a estar equivocada con total seguridad, así que prueba la recuperación por separado antes de culpar al modelo.
+Recuperación, permisos y fuentes, en ese orden. La búsqueda con IA (muchas veces construida con generación aumentada por recuperación, o RAG) encuentra las partes relevantes de tu contenido y hace que el modelo responda a partir de ellas. Si la recuperación trae el documento equivocado, la respuesta va a estar equivocada con total seguridad, así que prueba la recuperación por separado antes de culpar al modelo. Si RAG es nuevo para ti, empieza por [RAG explicado para founders](/es/blog/que-es-rag-guia-para-founders/).
 
 Los permisos son la parte que los equipos olvidan. Si un usuario no puede abrir un registro en tu producto, la búsqueda con IA nunca debe citarlo. Filtra los resultados con las mismas reglas de acceso que tu app ya aplica, antes de que algo llegue al modelo. Después muestra las fuentes junto a cada respuesta, para que revisar tome un clic.
 

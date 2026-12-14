@@ -57,7 +57,7 @@ Los rankings cambian cada pocos meses. Pasa tu propio conjunto de evaluación po
 
 La generación aumentada por recuperación (RAG) significa que tu sistema primero busca las partes relevantes de tus propios datos (artículos de ayuda, contratos, tickets anteriores) y se las entrega al modelo junto con la pregunta, para que responda con ese material y no de memoria.
 
-Lo necesitas cuando las respuestas tienen que salir de tu contenido, cuando ese contenido cambia seguido o cuando el usuario necesita una fuente que pueda revisar. Eso cubre a casi todos los productos B2B. Lo que más importa es lo menos vistoso: documentos fuente limpios, una división en fragmentos con sentido, permisos para que cada persona solo recupere lo que tiene derecho a ver, y una fuente visible para cada respuesta. Una recuperación mala se ve igual que un modelo malo, así que pruébala por separado.
+Lo necesitas cuando las respuestas tienen que salir de tu contenido, cuando ese contenido cambia seguido o cuando el usuario necesita una fuente que pueda revisar. Eso cubre a casi todos los productos B2B. Lo que más importa es lo menos vistoso: documentos fuente limpios, una división en fragmentos con sentido, permisos para que cada persona solo recupere lo que tiene derecho a ver, y una fuente visible para cada respuesta. Una recuperación mala se ve igual que un modelo malo, así que pruébala por separado. Nuestra guía sobre [qué es RAG y cuándo lo necesita tu producto](/es/blog/que-es-rag-guia-para-founders/) lo compara con el contexto largo, el fine-tuning y la búsqueda común.
 
 ![Laptop sobre un escritorio con líneas de código en un editor oscuro](../../assets/journal/how-to-build-an-ai-mvp/code-laptop.jpg)
 

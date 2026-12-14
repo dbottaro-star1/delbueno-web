@@ -61,7 +61,7 @@ We covered the underlying patterns in our guide to [AI-first product design](/ai
 
 ## What makes AI search work inside a B2B product?
 
-Retrieval, permissions and sources, in that order. AI search (often built with retrieval augmented generation, or RAG) finds the relevant pieces of your content and has the model answer from them. If retrieval pulls the wrong document, the answer will be confidently wrong, so test retrieval on its own before you blame the model.
+Retrieval, permissions and sources, in that order. AI search (often built with retrieval augmented generation, or RAG) finds the relevant pieces of your content and has the model answer from them. If retrieval pulls the wrong document, the answer will be confidently wrong, so test retrieval on its own before you blame the model. If RAG is new to you, start with [RAG explained for founders](/rag-explained-for-founders/).
 
 Permissions are the part teams forget. If a user cannot open a record in your product, AI search must never quote it. Filter results by the same access rules your app already enforces, before anything reaches the model. Then show the sources next to every answer, so checking takes one click.
 
