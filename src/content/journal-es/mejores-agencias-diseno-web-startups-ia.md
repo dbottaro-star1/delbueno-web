@@ -56,7 +56,7 @@ basement.studio se describe como un estudio de diseño e ingeniería digital con
 
 ### Webstacks: ideal para empresas de IA con financiamiento que escalan un sitio componible
 
-Webstacks se presenta como "The Composable Web Agency" y dice que construye sitios componibles para empresas de IA. Entre los logos de clientes de su sitio están Deepgram, HeyGen y Fireworks AI, y tiene un caso de estudio de OctoAI. Trabaja con empresas "From Series A to IPO" sobre tecnologías como Astro, Next.js, Webflow y Sanity, y entre sus clientes también hay empresas de ciberseguridad como Tanium y Varonis. Mira [webstacks.com](https://webstacks.com/).
+Webstacks se presenta como "The Composable Web Agency" y dice que construye sitios componibles para empresas de IA. Entre los logos de clientes de su sitio están Deepgram, HeyGen y Fireworks AI, y tiene un caso de estudio de OctoAI. Trabaja con empresas "From Series A to IPO" sobre tecnologías como Astro, Next.js, Webflow y Sanity, y entre sus clientes también hay empresas de ciberseguridad como Tanium y Varonis. Mira [webstacks.com](https://www.webstacks.com/).
 
 ### Refokus: ideal para posicionamiento, marca y sitio juntos
 
@@ -68,15 +68,15 @@ delbueno™ Studio, autor de este artículo, es un estudio de diseño de product
 
 ### Lazarev.agency: ideal para productos de IA donde el sitio y la app necesitan trabajo
 
-Lazarev.agency es una agencia de diseño de producto en San Francisco, fundada en 2015, que dice rediseñar plataformas complejas de IA, datos y B2B, y diseñar productos de IA desde 2017. Menciona como clientes a empresas SaaS y de IA desde late-seed hasta Serie B, incluye Webflow y diseño web para startups entre sus servicios, y muestra trabajos de IA como Elva, ganador de un Webby en 2026, y Accern. Mira [lazarev.agency](https://lazarev.agency/).
+Lazarev.agency es una agencia de diseño de producto en San Francisco, fundada en 2015, que dice rediseñar plataformas complejas de IA, datos y B2B, y diseñar productos de IA desde 2017. Menciona como clientes a empresas SaaS y de IA desde late-seed hasta Serie B, incluye Webflow y diseño web para startups entre sus servicios, y muestra trabajos de IA como Elva, ganador de un Webby en 2026, y Accern. Mira [lazarev.agency](https://www.lazarev.agency/).
 
 ### Baunfire: ideal para empresas de IA que venden a grandes empresas
 
-Baunfire se define como una agencia B2B de web y marca guiada por la estrategia, con base en Silicon Valley desde 2001. Su página de trabajos incluye casos de estudio de IA para SoundHound, Seekr, Lumana e Instabase, y ofrece mantenimiento web continuo. Mira [baunfire.com](https://www.baunfire.com/).
+Baunfire se define como una agencia B2B de web y marca guiada por la estrategia, con base en Silicon Valley desde 2001. Su página de trabajos incluye casos de estudio de IA para SoundHound, Seekr, Lumana e Instabase, y ofrece mantenimiento web continuo. Mira [baunfire.com](https://baunfire.com/).
 
 ### BRIX Agency: ideal para un equipo que trabaja solo en Webflow
 
-BRIX Agency construye en Webflow y dice haber trabajado con más de 50 startups de la industria de IA y haber hecho más de 200 sitios (las dos cifras las declara la propia agencia). Entre sus proyectos anteriores hay sitios para Paradox e Iambic. Mira [brixagency.com](https://www.brixagency.com/).
+BRIX Agency construye en Webflow y dice haber trabajado con más de 50 startups de la industria de IA y haber hecho más de 200 sitios (las dos cifras las declara la propia agencia). Entre sus proyectos anteriores hay sitios para Paradox e Iambic. Mira [brixagency.com](https://brixagency.com/).
 
 ## ¿Conviene que un mismo equipo haga el diseño y el desarrollo web de una startup de IA?
 

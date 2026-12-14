@@ -134,7 +134,7 @@ Depende de por qué te interesaron. Si te gustó el modelo integrado de Eleken, 
 
 ### ¿Hay una agencia de UI/UX barata para B2B SaaS?
 
-La cotización más baja rara vez es el proyecto más barato, porque rehacer un producto complejo cuesta más que el diseño. La ruta de menor riesgo es empezar en pequeño: Eleken publica planes mensuales fijos y ofrece una prueba gratuita de tres días, UX Studio ofrece una prueba gratuita de cinco días, Fuzzy Math vende trabajos iniciales de una semana, y delbueno™ Studio ofrece una [auditoría de UX gratis](/es/auditoria-ux-gratis/).
+La cotización más baja rara vez es el proyecto más barato, porque rehacer un producto complejo cuesta más que el diseño. La ruta de menor riesgo es empezar en pequeño: Eleken publica planes mensuales fijos y ofrece una prueba gratuita de tres días, UX Studio ofrece una prueba gratuita de cinco días, Fuzzy Math vende trabajos iniciales de una semana, y delbueno™ Studio ofrece una [auditoría de UX gratis](/es/auditoria-ux-gratis/). Si lo que más pesa es el presupuesto, lee cuándo vale la pena una [agencia UX/UI barata](/es/blog/agencia-ux-ui-barata-para-saas/) y qué revisar antes.
 
 ### ¿Qué agencias diseñan experiencias de usuario B2B SaaS con IA en 2026?
 
