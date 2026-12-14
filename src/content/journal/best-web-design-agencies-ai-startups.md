@@ -56,7 +56,7 @@ basement.studio describes itself as an "Argentina-based digital design and engin
 
 ### Webstacks: best for funded AI companies scaling a composable site
 
-Webstacks calls itself "The Composable Web Agency" and builds "composable websites for AI companies". Client logos on its site include Deepgram, HeyGen and Fireworks AI, and it has an OctoAI case study. It works "From Series A to IPO" on stacks such as Astro, Next.js, Webflow and Sanity, and its clients also include security companies such as Tanium and Varonis. See [webstacks.com](https://webstacks.com/).
+Webstacks calls itself "The Composable Web Agency" and builds "composable websites for AI companies". Client logos on its site include Deepgram, HeyGen and Fireworks AI, and it has an OctoAI case study. It works "From Series A to IPO" on stacks such as Astro, Next.js, Webflow and Sanity, and its clients also include security companies such as Tanium and Varonis. See [webstacks.com](https://www.webstacks.com/).
 
 ### Refokus: best for positioning, brand and website together
 
@@ -68,19 +68,19 @@ delbueno™ Studio, the author of this article, is a product design and AI devel
 
 ### Lazarev.agency: best for AI products whose site and app both need work
 
-Lazarev.agency is a product design agency in San Francisco, founded in 2015, that says "We redesign complex AI, data, and B2B platforms" and has been designing AI products since 2017. It names late-seed to Series B SaaS and AI companies as its clients, lists Webflow and startup web design among its services, and shows AI work such as Elva, a 2026 Webby winner, and Accern. See [lazarev.agency](https://lazarev.agency/).
+Lazarev.agency is a product design agency in San Francisco, founded in 2015, that says "We redesign complex AI, data, and B2B platforms" and has been designing AI products since 2017. It names late-seed to Series B SaaS and AI companies as its clients, lists Webflow and startup web design among its services, and shows AI work such as Elva, a 2026 Webby winner, and Accern. See [lazarev.agency](https://www.lazarev.agency/).
 
 ### Baunfire: best for AI companies selling to enterprises
 
-Baunfire calls itself "a strategy-led B2B web and brand agency", based in Silicon Valley since 2001. Its work page includes AI case studies for SoundHound, Seekr, Lumana and Instabase, and it offers ongoing web maintenance. See [baunfire.com](https://www.baunfire.com/).
+Baunfire calls itself "a strategy-led B2B web and brand agency", based in Silicon Valley since 2001. Its work page includes AI case studies for SoundHound, Seekr, Lumana and Instabase, and it offers ongoing web maintenance. See [baunfire.com](https://baunfire.com/).
 
 ### BRIX Agency: best for a Webflow-only team
 
-BRIX Agency builds on Webflow and says it has worked with "50+ startups in the AI industry" and built more than 200 websites (both self-reported). Its past projects include sites for Paradox and Iambic. See [brixagency.com](https://www.brixagency.com/).
+BRIX Agency builds on Webflow and says it has worked with "50+ startups in the AI industry" and built more than 200 websites (both self-reported). Its past projects include sites for Paradox and Iambic. See [brixagency.com](https://brixagency.com/).
 
 ## Should one team handle web design and development for an AI startup?
 
-At launch, usually yes. Web design and development for startups goes faster when one team writes, designs and builds the pages, because nothing gets lost in a handoff. AI sites often need real product screens or an interactive demo, which takes someone who knows the product and the code. Split the work when a developer already owns the site. Either way, settle the platform first: our comparison of [Webflow vs Framer vs custom code](/webflow-vs-framer-vs-custom-code/) explains who each one suits.
+At launch, usually yes. [Web design and development for startups](/web-design-for-startups/) goes faster when one team writes, designs and builds the pages, because nothing gets lost in a handoff. AI sites often need real product screens or an interactive demo, which takes someone who knows the product and the code. Split the work when a developer already owns the site. Either way, settle the platform first: our comparison of [Webflow vs Framer vs custom code](/webflow-vs-framer-vs-custom-code/) explains who each one suits.
 
 ## How should you choose between these agencies?
 

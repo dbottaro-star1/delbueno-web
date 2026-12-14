@@ -41,6 +41,8 @@ Every row in that table is a design problem first, an engineering problem second
 | Cost dashboard | Spend spikes hidden in nested menus | Surprise cloud bills, CFO pain |
 | Design debt | Each squad ships its own button style | Consistency rebellions and dev re-work |
 
+Alert rules can also fail the other way, by firing too often. Our guide to [alert fatigue](/alert-fatigue-ux-design/) covers how to decide which alerts should page a person.
+
 ## 3. A repeatable framework to fix it
 
 ### 3.1 Map workflow → metric

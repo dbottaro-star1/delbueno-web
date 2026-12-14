@@ -79,7 +79,7 @@ Los tooltips o los enlaces de ayuda deberían ofrecer explicaciones precisas y b
 
 ### **Notificaciones que no abruman**
 
-Las avalanchas de alertas generan insensibilidad. Muestra solo las alertas escaladas en el nivel superior. Envía el resto a una bandeja más discreta. Ofrece un resumen diario para las señales de menor prioridad. El trabajo del dashboard es apoyar las decisiones, no sonar una alarma constante.
+Las avalanchas de alertas generan insensibilidad. Muestra solo las alertas escaladas en el nivel superior. Envía el resto a una bandeja más discreta. Ofrece un resumen diario para las señales de menor prioridad. El trabajo del dashboard es apoyar las decisiones, no sonar una alarma constante. Nuestra guía sobre la [fatiga de alertas](/alert-fatigue-ux-design/) (en inglés) trae una prueba de cuatro preguntas para decidir qué alertas van arriba.
 
 ## **Cómo validar la claridad con los usuarios**
 

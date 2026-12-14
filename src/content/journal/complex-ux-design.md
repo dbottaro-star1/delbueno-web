@@ -79,7 +79,7 @@ Tooltips or help links should offer precise, short explanations that use domain 
 
 ### **Notifications that do not overwhelm**
 
-Alert floods create numbness. Show only escalated alerts at the top level. Route the rest to a subdued inbox. Provide a daily digest for lower priority signals. The job of the dashboard is decision support, not constant alarm.
+Alert floods create numbness. Show only escalated alerts at the top level. Route the rest to a subdued inbox. Provide a daily digest for lower priority signals. The job of the dashboard is decision support, not constant alarm. Our guide to [alert fatigue](/alert-fatigue-ux-design/) has a four-question test for deciding which alerts belong at the top.
 
 ## **Validating clarity with users**
 

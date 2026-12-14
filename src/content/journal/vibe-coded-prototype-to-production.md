@@ -31,7 +31,7 @@ You usually own the code too. Lovable and Bolt can both sync a project to a GitH
 
 Run a short audit first: map the data, list the risks and mark each part keep, fix or replace. Refactor when the structure is sound and the problems are local. Rebuild the core when sign-in, permissions or the data model are tangled, and keep the prototype as the reference for flows and copy. Many teams end up with a mix: the interface survives, the back end gets rebuilt.
 
-Our guide on [how to build an AI MVP](/how-to-build-an-ai-mvp/) covers scoping, models and evals, and [can one team design and build an AI MVP](/one-team-design-and-build-ai-mvp/) explains why design and engineering decisions belong together. Our [AI development service](/services/ai-development/) designs and builds AI products with one team. If you want a second opinion on your prototype, [book a call](/contact/).
+Our guide on [how to build an AI MVP](/how-to-build-an-ai-mvp/) covers scoping, models and evals, and [can one team design and build an AI MVP](/one-team-design-and-build-ai-mvp/) explains why design and engineering decisions belong together. Our [AI development service](/services/ai-development/) designs and builds AI products with one team. If the product is nearly ready and the site that has to sell it is not, our guide to [web design and development for startups](/web-design-for-startups/) covers the pages to launch with. If you want a second opinion on your prototype, [book a call](/contact/).
 
 ## Frequently asked questions
 

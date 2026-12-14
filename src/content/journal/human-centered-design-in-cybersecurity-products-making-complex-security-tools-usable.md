@@ -68,7 +68,7 @@ These symptoms often point to poor **enterprise security UX** rather than missin
 
 Alert overload and prioritization.
 
-Security tools generate a lot of signals. Not all signals matter. If your UX does not help users decide what to do first, the platform becomes exhausting.
+Security tools generate a lot of signals. Not all signals matter. If your UX does not help users decide what to do first, the platform becomes exhausting. Left alone, that turns into [alert fatigue](/alert-fatigue-ux-design/): analysts skim or mute everything, including the signal that mattered.
 
 A good security interface should make it easy to answer:
 What is urgent?
