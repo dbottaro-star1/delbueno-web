@@ -10,6 +10,7 @@ import { legacyRedirects } from './redirects/legacy.mjs';
 import { LANG_META, LANGS } from './src/i18n/config.ts';
 import { alternates } from './src/i18n/routes.ts';
 import { externalLinks } from './plugins/satteri-external-links.mjs';
+import { taskListLabels } from './plugins/satteri-task-list-labels.mjs';
 
 /**
  * Deployment is controlled by three environment variables:
@@ -105,6 +106,8 @@ export default defineConfig({
       features: { smartPunctuation: false },
       // The guard goes first so it sees the raw tree before anything rewrites it.
       mdastPlugins: [contentGuard(), baseLinks(BASE_PATH), externalLinks()],
+      // Task list checkboxes get the item text as their accessible name.
+      hastPlugins: [taskListLabels()],
     }),
   },
   integrations: [

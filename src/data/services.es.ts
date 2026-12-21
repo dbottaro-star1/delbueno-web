@@ -126,7 +126,7 @@ export const servicesEs: Record<Service['slug'], ServiceText> = {
       text: 'Una función en alta fidelidad suele tomar de 1 a 2 semanas, y seguimos durante la implementación para revisar los builds.',
     },
     readingNote:
-      '¿Estás eligiendo una [agencia de diseño UX/UI para B2B SaaS](best-ux-design-agencies-b2b-saas)? Comparamos 11 según para qué es ideal cada una. Si tu producto mueve dinero, mira cómo elegir una [agencia de diseño fintech](ux-design-for-fintech-startups).',
+      '¿Estás eligiendo una [agencia de diseño UX para SaaS](best-ux-design-agencies-b2b-saas) para un producto B2B? Comparamos 11 según para qué es ideal cada una. Si tu producto mueve dinero, mira cómo elegir una [agencia de diseño fintech](ux-design-for-fintech-startups).',
     faqs: [
       {
         q: '¿Qué tan rápido pueden empezar?',

@@ -1,9 +1,9 @@
 ---
 title: "UX para agentes de IA: cómo diseñar controles human-in-the-loop"
-seoTitle: "Agentes de IA human-in-the-loop: UX para aprobaciones"
-description: "Cómo diseñar aprobaciones human-in-the-loop para agentes de IA: vista previa antes, posibilidad de interrumpir durante, y auditoría y deshacer después."
+seoTitle: "Aprobación humana para agentes de IA: cuándo pedirla"
+description: "Aprobación humana para agentes de IA: cuándo pedirla, cómo diseñar la vista previa, la pausa y el deshacer, y qué SDK de agentes documentan aprobaciones."
 pubDate: 2026-06-29
-updatedDate: 2026-07-22
+updatedDate: 2026-12-21
 author: "Dani Bottaro"
 category: "IA y UX"
 heroImage: "../../assets/journal/ai-agent-ux-human-in-the-loop/pexels-photo-32845700.jpeg"
@@ -77,3 +77,17 @@ Si lanzas UX de agentes, vigila dos números y míralos uno contra el otro. La t
 Los equipos que lo hacen bien dejan de tratar al humano y al agente como cosas separadas. Los diseñan como un solo sistema, en conjunto, no como un modelo con un cuadro de confirmación pegado al final. Nielsen Norman Group sostiene lo mismo al defender mantener [una buena dosis de criterio humano](https://www.nngroup.com/articles/ai-ux-getting-started/) en cualquier flujo de trabajo con IA. Es más difícil de lo que suena, porque obliga a tomar decisiones de producto sobre autoridad, reversibilidad y atención antes de que alguien haya dibujado una sola pantalla. Si todavía estás definiendo la primera versión, nuestra guía sobre [cómo construir un MVP de IA](/es/blog/como-construir-un-mvp-de-ia/) recorre esas decisiones iniciales, desde las evaluaciones hasta los guardrails. Si tu agente es una función de IA dentro de un producto que ya existe, empieza por [cómo agregar funciones de IA a un producto SaaS](/es/blog/como-agregar-funciones-de-ia-a-un-saas/). Si automatiza el trabajo administrativo de tu propio equipo, lee [dónde rinden los agentes de IA en procesos internos](/es/blog/agentes-de-ia-para-flujos-internos/).
 
 Si estás construyendo un producto con agentes y das vueltas sobre si resolver estos patrones internamente o sumar a un socio que ya haya entregado UX de producto complejo en IA, Cloud y Fintech, [habla con delbueno™ Studio](/es/contacto/). Mejor acertar con la capa human-in-the-loop ahora, antes de que salga la versión que mueve dinero sin ella.
+
+## Preguntas frecuentes
+
+### ¿Qué plataformas de agentes de IA permiten pedir aprobación humana antes de acciones sensibles?
+
+Varios frameworks de agentes documentan una pausa para la aprobación de una persona antes de que se ejecute una herramienta. El OpenAI Agents SDK para JavaScript y TypeScript lo explica en su [guía de human-in-the-loop](https://openai.github.io/openai-agents-js/guides/human-in-the-loop/) (en inglés): una herramienta marcada como que necesita aprobación detiene la ejecución hasta que alguien aprueba o rechaza la llamada. El [middleware de human-in-the-loop de LangChain](https://docs.langchain.com/oss/python/langchain/human-in-the-loop) (en inglés), construido sobre las interrupciones de LangGraph, pausa antes de las llamadas a herramientas que elijas para que una persona las apruebe, las edite o las rechace. Amazon Bedrock Agents puede [pedirle al usuario que confirme o rechace una acción](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html) (en inglés) antes de ejecutarla. La [especificación de herramientas](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) (en inglés) del Model Context Protocol dice que siempre debería haber una persona en el circuito que pueda rechazar las llamadas a herramientas. El framework te da la pausa. Lo que la persona ve en ella, la vista previa con los números, lo sigues diseñando tú.
+
+### ¿Cuándo necesita un agente de IA la aprobación de una persona?
+
+Cuando la acción es difícil de deshacer y afecta a muchas personas, registros o dinero. Ordena cada acción según su reversibilidad y su radio de impacto: deja correr las acciones pequeñas y reversibles, suma un resumen y un deshacer a las reversibles grandes, usa una confirmación ligera en las irreversibles pequeñas y exige una aprobación explícita, con los números a la vista, en las irreversibles grandes.
+
+### ¿Cuánto tiempo debería esperar una acción de un agente de IA la aprobación de una persona?
+
+No hay una espera estándar. Átala a la acción, no a un temporizador general. Una aprobación pendiente debería seguir pendiente hasta que alguien decida o hasta que los datos en los que se basa queden desactualizados, y entonces vencer como no aprobada, nunca como aprobada. Muestra cuánto tiempo lleva esperando el pedido, avisa a quien tiene que aprobar y deja que el agente siga con el trabajo que no depende de esa decisión.

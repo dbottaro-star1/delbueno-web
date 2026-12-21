@@ -3,6 +3,7 @@ title: "Diseñando claridad: principios de UX para dashboards SaaS complejos"
 seoTitle: "Claridad en UX para SaaS: principios para dashboards"
 description: "La claridad en el UX de SaaS empieza en el dashboard. Reduce la carga cognitiva, define una jerarquía clara y vincula cada métrica con una acción."
 pubDate: 2025-11-11
+updatedDate: 2026-12-21
 author: "Dani Bottaro"
 category: "Estrategia de UX"
 heroImage: "../../assets/journal/complex-ux-design/complex-UX-design-1.jpeg"
@@ -81,6 +82,18 @@ Los tooltips o los enlaces de ayuda deberían ofrecer explicaciones precisas y b
 
 Las avalanchas de alertas generan insensibilidad. Muestra solo las alertas escaladas en el nivel superior. Envía el resto a una bandeja más discreta. Ofrece un resumen diario para las señales de menor prioridad. El trabajo del dashboard es apoyar las decisiones, no sonar una alarma constante. Nuestra guía sobre la [fatiga de alertas](/alert-fatigue-ux-design/) (en inglés) trae una prueba de cuatro preguntas para decidir qué alertas van arriba.
 
+## **Resúmenes con IA y asistentes en los dashboards**
+
+Muchos dashboards SaaS ahora abren con un resumen generado por IA, o suman un panel de asistente que responde preguntas sobre los datos. La columna vertebral de arriba sigue valiendo, y pesa más, porque un párrafo seguro de sí mismo puede esconder una lectura equivocada de los números.
+
+- **Haz que el resumen siga el orden estado, factores y acción.** Una línea sobre el estado general, los dos o tres factores que lo explican y el siguiente paso. Un resumen que se lee como un informe compite con el dashboard en lugar de llevar a él.
+- **Vincula cada afirmación con sus datos.** Cada oración debería abrir la vista filtrada, el gráfico o la tabla de donde salió, para que el usuario pueda comprobarla con un clic. Es el lado práctico del [UX de IA explicable](/explainable-ai-ux/) (en inglés).
+- **Muestra la ventana de tiempo y cuándo se generó.** Una etiqueta como "últimas 24 horas, actualizado 09:40" evita que alguien actúe sobre un resumen viejo en medio de un incidente.
+- **Mantén los números en pantalla.** El resumen va arriba de las tarjetas de factores, nunca en su lugar. Los usuarios técnicos confían en lo que pueden verificar.
+- **Trata las correcciones sugeridas como propuestas.** Si el asistente puede cambiar un umbral, escalar un servicio o cerrar alertas, pásalo por la misma vista previa y aprobación que diseñarías para un agente. Nuestra guía sobre la [aprobación humana para agentes de IA](/es/blog/ux-agentes-ia-human-in-the-loop/) muestra qué acciones la necesitan.
+
+Prueba el resumen como el resto del dashboard: pide a tres usuarios que lo lean y digan qué harían después. Si su respuesta no coincide con el estado, el factor y la acción que buscabas, corrige el resumen antes de sumarle más contenido.
+
 ## **Cómo validar la claridad con los usuarios**
 
 La investigación no tiene por qué frenarte. Con el **UX para usuarios técnicos**, un plan ligero puede darte confianza en cuestión de días.
@@ -123,13 +136,27 @@ Esta lista respalda un **UX de dashboards SaaS** que respeta a los **usuarios t�
 
 A los líderes les importan los resultados. Vincula el trabajo en el dashboard con métricas que importen. El tiempo hasta la decisión durante la revisión de un incidente. El tiempo hasta el primer clic de los usuarios nuevos. La cantidad de pasos entre la alerta y la resolución. El volumen de tickets de soporte relacionados con la confusión en el dashboard. Si las mides antes y después del rediseño, tendrás una historia clara que une el **diseño de UX complejo** con la activación y la retención. Esa historia convence más que cualquier guía de estilo estática.
 
-## **Preguntas comunes de los stakeholders**
+## Preguntas frecuentes
 
-¿Y si los ejecutivos quieren más elementos visuales en la primera pantalla? Dales una vista general aparte, con la misma columna vertebral y las mismas rutas de enlace. El dashboard principal debería reflejar la job story de los operadores principales.
+### ¿Y si los ejecutivos quieren más elementos visuales en la primera pantalla?
 
-¿La revelación progresiva esconde detalles importantes? No, porque los detalles siguen ahí. Simplemente están organizados según el nivel de compromiso. Quienes toman decisiones ven primero el estado y los factores. Quienes investigan pueden expandir hasta los datos en bruto cuando lo necesiten.
+Dales una vista general aparte, con la misma columna vertebral y las mismas rutas de enlace. El dashboard principal debería reflejar la job story de los operadores principales.
 
-¿Necesitamos un dashboard distinto para cada rol? Empieza con un solo dashboard que se adapte mediante vistas guardadas y permisos. Sepáralo únicamente cuando las necesidades reales de cada rol se alejen de una forma que no se pueda resolver con filtros y ajustes preestablecidos.
+### ¿La revelación progresiva esconde detalles importantes?
+
+No, porque los detalles siguen ahí. Simplemente están organizados según el nivel de compromiso. Quienes toman decisiones ven primero el estado y los factores. Quienes investigan pueden expandir hasta los datos en bruto cuando lo necesiten.
+
+### ¿Necesitamos un dashboard distinto para cada rol?
+
+Empieza con un solo dashboard que se adapte mediante vistas guardadas y permisos. Sepáralo únicamente cuando las necesidades reales de cada rol se alejen de una forma que no se pueda resolver con filtros y ajustes preestablecidos. Nuestra guía de [UX de permisos](/es/blog/diseno-ux-permisos-rbac/) explica cómo los roles cambian lo que ve cada persona.
+
+### ¿Cuántas métricas debería mostrar un dashboard SaaS en la primera pantalla?
+
+Las mínimas para mostrar el estado y lo que lo explica. En la mayoría de los dashboards operativos eso es un estado principal y tres tarjetas de factores, cada una con un enlace a una vista filtrada. Todo lo demás queda a un clic de profundidad.
+
+### ¿Un dashboard SaaS debería tener un resumen con IA?
+
+Solo si lleva a las personas a la siguiente acción más rápido que leer las tarjetas. Si sumas uno, mantenlo breve, vincula cada afirmación con los datos que la respaldan, muestra la ventana de tiempo y deja los números en pantalla. Cualquier cambio que sugiera el asistente debería pasar por una vista previa y un paso de aprobación.
 
 ## **Conclusión**
 

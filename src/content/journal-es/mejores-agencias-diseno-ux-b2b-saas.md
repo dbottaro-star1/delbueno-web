@@ -100,7 +100,7 @@ Koru UX trabaja con empresas de software de salud y empresarial, con oficinas en
 
 Netguru es una empresa de software con sede en Poznań, Polonia, con más de 400 personas según su sitio. Ofrece diseño de producto y experiencia junto con ingeniería, IA y nube, y en 2026 su página principal pone por delante el comercio nativo de IA, con IKEA y Volkswagen entre sus logos. Tenla en cuenta cuando necesites diseñadores y un equipo de desarrollo grande bajo un mismo contrato. Más en [netguru.com](https://www.netguru.com/).
 
-## ¿Cómo elegir entre estas agencias?
+## ¿Cómo elegir una agencia de diseño UX/UI B2B?
 
 ![Laptop sobre un escritorio con una videollamada en cuadrícula junto a una taza de café](../../assets/journal/best-ux-design-agencies-b2b-saas/laptop-video-call.jpg)
 
