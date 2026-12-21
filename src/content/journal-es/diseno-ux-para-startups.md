@@ -34,7 +34,7 @@ En pre-seed el trabajo de diseño es acotado. Necesitas un prototipo lo bastante
 
 ### Seed: arregla el camino al primer valor
 
-Seed es cuando aparecen usuarios reales sin que tú estés en la llamada. La gran pregunta de UX pasa a ser la activación: ¿una cuenta nueva llega al momento en que el producto hace clic? También es cuando [la deuda de UX empieza a frenar el crecimiento](/from-mvp-to-scale-ux-mistakes-that-kill-b2b-saas-growth/) (en inglés), a medida que se suman funciones sin un patrón compartido.
+Seed es cuando aparecen usuarios reales sin que tú estés en la llamada. La gran pregunta de UX pasa a ser la activación: ¿una cuenta nueva llega al momento en que el producto hace clic? También es cuando [la deuda de UX empieza a frenar el crecimiento](/from-mvp-to-scale-ux-mistakes-that-kill-b2b-saas-growth/) (en inglés), a medida que se suman funciones sin un patrón compartido. Para una lista de lo que el MVP tiene que resolver bien en esta etapa, y lo que puede esperar, lee [qué necesita la UX de un MVP en etapa seed para convertir usuarios](/es/blog/ux-de-mvp-para-startups-seed/).
 
 ### Serie A: construye las bases
 

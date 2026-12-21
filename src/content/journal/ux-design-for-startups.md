@@ -34,7 +34,7 @@ At pre-seed the design job is narrow. You need a prototype good enough to run cu
 
 ### Seed: fix the path to first value
 
-Seed is when real users show up without you on the call. The big UX question becomes activation: does a new account reach the moment where the product clicks? This is also when [UX debt starts to slow growth](/from-mvp-to-scale-ux-mistakes-that-kill-b2b-saas-growth/), as features get bolted on without a shared pattern.
+Seed is when real users show up without you on the call. The big UX question becomes activation: does a new account reach the moment where the product clicks? This is also when [UX debt starts to slow growth](/from-mvp-to-scale-ux-mistakes-that-kill-b2b-saas-growth/), as features get bolted on without a shared pattern. For a checklist of what the MVP has to get right at this stage, and what can wait, read [what seed-stage MVP UX needs to convert users](/seed-stage-mvp-ux/).
 
 ### Series A: build the foundations
 

@@ -21,7 +21,7 @@ Un ritmo típico para un MVP de un solo flujo:
 - **Semanas 2 y 3:** estados vacíos, errores, configuración y los casos borde que van a preguntar los ingenieros, en un prototipo navegable.
 - **Últimos días:** una entrega con componentes, estados y notas desde las que se pueda desarrollar, y revisión de diseño mientras se arma la primera versión.
 
-Si todavía estás decidiendo qué entra en el MVP, nuestra [guía de diseño UX para startups](/es/blog/diseno-ux-para-startups/) explica qué importa en pre-seed y seed.
+Si todavía estás decidiendo qué entra en el MVP, nuestra [guía de diseño UX para startups](/es/blog/diseno-ux-para-startups/) explica qué importa en pre-seed y seed, y nuestra lista de [qué necesita la UX de un MVP en etapa seed para convertir](/es/blog/ux-de-mvp-para-startups-seed/) muestra qué resolver primero y qué puede esperar.
 
 ## ¿Qué hace que lleve más tiempo?
 

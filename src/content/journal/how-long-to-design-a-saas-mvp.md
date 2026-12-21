@@ -21,7 +21,7 @@ A typical rhythm for a single-workflow MVP:
 - **Weeks 2 and 3:** empty states, errors, settings and the edge cases engineers will ask about, in a clickable prototype.
 - **Final days:** a handoff with components, states and notes developers can build from, then design review while the first build comes together.
 
-If you are still deciding what belongs in the MVP, our [UX design for startups guide](/ux-design-for-startups/) covers what matters at pre-seed and seed.
+If you are still deciding what belongs in the MVP, our [UX design for startups guide](/ux-design-for-startups/) covers what matters at pre-seed and seed, and our checklist of [what seed-stage MVP UX needs to convert users](/seed-stage-mvp-ux/) shows what to get right first and what can wait.
 
 ## What makes it take longer?
 
