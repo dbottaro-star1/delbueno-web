@@ -79,7 +79,7 @@ src/
   styles/global.css      Design tokens and base styles
   styles/es.css          Type adjustments for Spanish, scoped to html[lang='es']
   pages/                 Routes. English at the root, Spanish in pages/es/. Each page file renders a view
-plugins/                 Markdown plugins (base-path links, content guard that fails the build on raw HTML and unsafe URLs)
+plugins/                 Markdown plugins (base-path links, external link rel, task list checkbox labels, content guard that fails the build on raw HTML and unsafe URLs)
 security/                csp.json: the one source for the Content-Security-Policy (meta tag, Cloudflare header, CI check)
 redirects/               Cloudflare redirects and the 410 list
 scripts/                 Node tools: quality gates (lint-copy, check-redirects, check-csp, check-seo), build-icons and the Dribbble sync

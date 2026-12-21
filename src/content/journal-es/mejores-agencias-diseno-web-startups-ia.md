@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las mejores agencias de diseño web para startups de IA en 2026?"
-seoTitle: "Mejores agencias de diseño web para startups de IA"
-description: "¿Buscas una agencia de diseño web para tu startup de IA? Comparamos 7 en 2026 con criterios claros: para qué es ideal cada una y qué trabajo de IA muestra."
+seoTitle: "Mejores agencias de diseño web para startups de IA (2026)"
+description: "¿Tu startup de IA acaba de cerrar su ronda seed? Comparamos 7 agencias de diseño web: para qué es ideal cada una, qué trabajo de IA muestra y cómo elegir."
 pubDate: 2026-12-07
 author: "Dani Bottaro"
 category: "Diseño web"

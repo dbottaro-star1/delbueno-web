@@ -34,6 +34,9 @@ What the file covers:
 - Blog index: the blog lived at `/journal/` for its first days on the new site (October 2026), so `/journal/`, its
   pages, categories and feed point to the same paths under `/blog/`, the old WordPress address.
 - Author archives: the three real authors go to `/about/`.
+- Old WordPress URLs that Search Console and analytics still showed returning 404 in December 2026: `/tag/ux-for-saas/`
+  goes to the B2B SaaS blog category, `/tag/mobile-design/` and `/mobile-app-design` (with and without the slash) to
+  `/services/product-design/`, and `/web-development/` to `/services/web-design/`.
 - Feeds: `/feed/`, `/comments/feed/` and every category feed go to `/blog/rss.xml`.
 - Sitemaps: `/sitemap.xml`, `/sitemap_index.xml`, `/post-sitemap.xml`, `/page-sitemap.xml` and `/category-sitemap.xml`
   go to `/sitemap-index.xml`. These sources are files, so they have no trailing slash.

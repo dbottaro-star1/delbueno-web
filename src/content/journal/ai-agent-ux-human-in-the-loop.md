@@ -1,9 +1,9 @@
 ---
 title: "AI Agent UX: Designing Human-in-the-Loop Controls"
-seoTitle: "Human Approval for AI Agents: When Should an Agent Ask?"
-description: "When should an AI agent ask a human first? Sort actions by reversibility and blast radius, then design the preview, the stop and the undo users can trust."
+seoTitle: "Human Approval for AI Agents: UX and Platform Support"
+description: "Human approval for AI agents: when an agent should ask first, how to design the preview, stop and undo, and which agent SDKs document tool approval."
 pubDate: 2026-06-29
-updatedDate: 2026-07-22
+updatedDate: 2026-12-21
 author: "Dani Bottaro"
 category: "AI & UX"
 heroImage: "../../assets/journal/ai-agent-ux-human-in-the-loop/pexels-photo-32845700.jpeg"
@@ -77,3 +77,17 @@ If you ship agent UX, keep an eye on two numbers, and watch them against each ot
 The teams who get this right stop treating the human and the agent as separate things. They design them as one system, together, not a model with a confirmation dialog stapled on at the end. Nielsen Norman Group argues the same for keeping [a heavy dose of human judgment](https://www.nngroup.com/articles/ai-ux-getting-started/) in any AI workflow. It’s harder than it sounds, because it forces product decisions about authority, reversibility, and attention before anyone has drawn a single screen. If you are still scoping the first version, our guide on [how to build an AI MVP](/how-to-build-an-ai-mvp/) walks through those early decisions, from evals to guardrails. If your agent is one AI feature inside an existing product, start with [how to add AI features to a SaaS product](/how-to-add-ai-features-to-saas/). If it automates your own back-office work, read [where AI agents pay off in internal workflows](/ai-agents-internal-workflows/).
 
 If you’re building an agentic product and going back and forth on whether to work these patterns out in-house or bring in a partner who has already shipped complex product UX across AI, Cloud, and Fintech, [talk to delbueno™ Studio](/contact/). Better to get the human-in-the-loop layer right now, before the version that moves money ships without it.
+
+## Frequently asked questions
+
+### Which AI agent platforms support human approval before sensitive actions?
+
+Several agent frameworks document a pause for human approval before a tool runs. The OpenAI Agents SDK for JavaScript and TypeScript explains it in its [human-in-the-loop guide](https://openai.github.io/openai-agents-js/guides/human-in-the-loop/): a tool marked as needing approval stops the run until someone approves or rejects the call. LangChain's [human-in-the-loop middleware](https://docs.langchain.com/oss/python/langchain/human-in-the-loop), built on LangGraph interrupts, pauses before the tool calls you choose so a person can approve, edit or reject them. Amazon Bedrock Agents can [ask the user to confirm or deny an action](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html) before it runs. The Model Context Protocol [tools specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) says there should always be a human in the loop who can deny tool calls. The framework gives you the pause. What the person sees in it, the preview with the numbers, is still yours to design.
+
+### When does an AI agent need human approval?
+
+When an action is hard to undo and touches a lot of people, records or money. Sort every action by reversibility and blast radius: let small reversible actions run, add a summary and an undo to large reversible ones, use a light confirm for small irreversible ones, and require explicit approval with the numbers in view for large irreversible ones.
+
+### How long should an AI agent action wait for human approval?
+
+There is no standard wait. Tie it to the action, not to a global timer. A pending approval should stay pending until someone decides or the data behind it goes stale, and then expire as not approved, never as approved. Show how long the request has been waiting, notify the approver, and let the agent carry on with work that does not depend on the decision.

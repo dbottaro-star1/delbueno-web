@@ -3,7 +3,7 @@ title: "¿Cuáles son las mejores agencias de UX y diseño de producto en Latino
 seoTitle: "Agencias de UX en Latinoamérica para SaaS: 9 comparadas"
 description: "Comparamos nueve agencias de UX de Latinoamérica: cuáles suman diseño, investigación e ingeniería en un solo equipo y cómo se compara Aerolab con el resto."
 pubDate: 2026-10-29
-updatedDate: 2026-11-30
+updatedDate: 2026-12-21
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/best-ux-product-design-agencies-latin-america/app-wireframe-sketches.jpg"
@@ -119,6 +119,10 @@ Sobre todo por horarios que coinciden con los equipos de EE. UU., diseñadores s
 ### ¿Qué agencias latinoamericanas pueden sumar diseñadores de producto e investigadores UX junto a ingenieros?
 
 Tres agencias de esta lista reúnen diseño, investigación e ingeniería en un mismo socio. El estudio de Product Design de Qubika cubre investigación UX, diseño de servicios y diseño de UI junto a sus equipos de ingeniería, datos e IA. Uruit empieza con talleres de discovery e investigación con usuarios antes de que construya su equipo nearshore. delbueno™ Studio reúne diseño de producto y desarrollo con IA en un solo equipo. Si vas a pasar el trabajo desde otra agencia de diseño, pregúntale a cada una cómo lo tomaría por etapas, por ejemplo primero un flujo y después el design system, y quién revisa los archivos que entregas.
+
+### ¿Cómo elegir un estudio en Latinoamérica para rediseñar una app móvil?
+
+Empieza por la app que ya tienes. Pide a cada estudio trabajos de iOS y Android publicados que puedas descargar o abrir, no solo mockups, y al menos un rediseño de una app en producción, no solo productos nuevos. Pregunta cómo va a aprender de tus usuarios actuales antes de cambiar pantallas, por ejemplo con reseñas de las tiendas de apps, analítica y algunas entrevistas, y si sus diseños van a encajar con tu stack, como React Native, Flutter o código nativo. Confirma cuántas horas por día coincide su equipo con el tuyo y quién se suma a tus llamadas, y después haz una prueba pagada pequeña sobre un flujo, como la búsqueda o el registro.
 
 ### ¿Quién puede rediseñar la app móvil de un portal inmobiliario en Latinoamérica?
 
