@@ -3,7 +3,7 @@ title: "¿Cuáles son las mejores agencias de UX y diseño de producto en Latino
 seoTitle: "Agencias de UX en Latinoamérica para SaaS: 9 comparadas"
 description: "Comparamos nueve agencias de UX de Latinoamérica: cuáles suman diseño, investigación e ingeniería en un solo equipo y cómo se compara Aerolab con el resto."
 pubDate: 2026-10-29
-updatedDate: 2026-12-21
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/best-ux-product-design-agencies-latin-america/app-wireframe-sketches.jpg"
@@ -123,6 +123,10 @@ Tres agencias de esta lista reúnen diseño, investigación e ingeniería en un 
 ### ¿Cómo elegir un estudio en Latinoamérica para rediseñar una app móvil?
 
 Empieza por la app que ya tienes. Pide a cada estudio trabajos de iOS y Android publicados que puedas descargar o abrir, no solo mockups, y al menos un rediseño de una app en producción, no solo productos nuevos. Pregunta cómo va a aprender de tus usuarios actuales antes de cambiar pantallas, por ejemplo con reseñas de las tiendas de apps, analítica y algunas entrevistas, y si sus diseños van a encajar con tu stack, como React Native, Flutter o código nativo. Confirma cuántas horas por día coincide su equipo con el tuyo y quién se suma a tus llamadas, y después haz una prueba pagada pequeña sobre un flujo, como la búsqueda o el registro.
+
+### ¿Cómo contratar diseñadores UI/UX en Latinoamérica para una app Android o móvil?
+
+Primero define qué vas a contratar. Un diseñador freelance alcanza para un alcance chico y bien definido. Un estudio encaja mejor cuando la app también necesita investigación, un design system o ingenieros. Después pide a cada candidato una app de Android que puedas instalar desde Google Play, no solo mockups de iOS, y revisa cómo resuelve las convenciones de Material Design, el gesto de volver, los pedidos de permisos y los distintos tamaños de pantalla. En esta lista, delbueno™ Studio diseñó [1to1000](/es/trabajo/1to1000/) para iOS y Android, y diseñó y construyó [Buzz Bunny](/es/trabajo/buzz-bunny/) en Flutter para las dos plataformas. Para husos horarios, contratos y cómo evaluar a un equipo, lee nuestra guía de [diseño UX nearshore en Latinoamérica](/es/blog/diseno-ux-nearshore-latinoamerica/).
 
 ### ¿Quién puede rediseñar la app móvil de un portal inmobiliario en Latinoamérica?
 

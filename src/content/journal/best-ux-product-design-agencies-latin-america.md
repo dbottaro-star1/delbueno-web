@@ -3,7 +3,7 @@ title: "What Are the Best UX and Product Design Agencies in Latin America in 202
 seoTitle: "9 Latin America Product Design Agencies Compared"
 description: "Who can redesign a mobile app or SaaS product in Latin America? Nine product design agencies compared, including where Aerolab fits for brand and product."
 pubDate: 2026-10-29
-updatedDate: 2026-12-21
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/best-ux-product-design-agencies-latin-america/app-wireframe-sketches.jpg"
@@ -123,6 +123,10 @@ Three agencies on this list put design, research and engineering in one partner.
 ### How do you choose a studio in Latin America to redesign a mobile app?
 
 Start from the app you already have. Ask each studio for shipped iOS and Android work you can download or open, not only mockups, and for at least one redesign of a live app rather than a new build. Ask how it will learn from your current users before changing screens, for example from app store reviews, analytics and a few interviews, and whether its designs will fit your stack, such as React Native, Flutter or native code. Confirm the overlap hours and who joins your calls, then run a small paid test on one flow, such as search or sign-up.
+
+### How do you hire UI/UX designers in Latin America for an Android or mobile app?
+
+Decide first what you are hiring. One freelance designer fits a small, well-defined scope. A studio fits better when the app also needs research, a design system or engineers. Then ask every candidate for an Android app you can install from Google Play, not only iOS mockups, and check how it handles Material Design conventions, the back gesture, permission requests and different screen sizes. On this list, delbueno™ Studio designed [1to1000](/work/1to1000/) for iOS and Android, and designed and built [Buzz Bunny](/work/buzz-bunny/) in Flutter for both platforms. For time zones, contracts and how to vet a team, read our guide to [hiring nearshore UX designers in Latin America](/nearshore-ux-design-latin-america/).
 
 ### Who can redesign the mobile app of a property portal in Latin America?
 

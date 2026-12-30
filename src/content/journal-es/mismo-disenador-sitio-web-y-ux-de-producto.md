@@ -25,7 +25,7 @@ Un sitio de marketing es mensaje, conversión, SEO, un CMS que tu equipo pueda e
 
 Sepáralo cuando el producto es software B2B complejo (dashboards, permisos, alertas) que necesita un diseñador a tiempo completo, o cuando marketing hace experimentos en el sitio todas las semanas. En ese caso mantén una base compartida: una sola persona dueña de la marca, los mismos tokens de tipografía y color, y la regla de actualizar las capturas del sitio cuando cambia el producto.
 
-Nuestra guía de [diseño web para startups](/es/blog/diseno-web-para-startups/) explica qué necesita un sitio de lanzamiento, y [Webflow vs Framer vs código propio](/es/blog/webflow-vs-framer-vs-codigo-propio/) te ayuda a elegir una plataforma que puedan editar las personas correctas. Para el lado del producto, mira nuestra [guía de diseño UX para startups](/es/blog/diseno-ux-para-startups/).
+Nuestra guía de [diseño web para startups](/es/blog/diseno-web-para-startups/) explica qué necesita un sitio de lanzamiento, y [Webflow vs Framer vs código propio](/es/blog/webflow-vs-framer-vs-codigo-propio/) te ayuda a elegir una plataforma que puedan editar las personas correctas. Para el lado del producto, mira nuestra [guía de diseño UX para startups](/es/blog/diseno-ux-para-startups/). Si vendes un producto de IA, nuestra lista de [agencias de diseño web para startups de IA](/es/blog/mejores-agencias-diseno-web-startups-ia/) muestra qué equipos trabajan tanto el sitio como la app.
 
 delbueno™ Studio diseña sitios de lanzamiento y UX de producto para startups B2B, con el mismo equipo cuando tiene sentido. Mira nuestro [servicio de diseño web](/es/servicios/diseno-web/) o [agenda una llamada](/es/contacto/).
 

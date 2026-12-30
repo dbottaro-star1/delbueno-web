@@ -152,7 +152,7 @@ This keeps your team focused on outcomes, not features. If you skip this, you en
 
 ### **Step 2: Identify friction using data and feedback**
 
-Look at onboarding drop-offs, feature adoption, support tickets, and session recordings if you have them. AI can help summarize, but your team must decide what matters.
+Look at [SaaS onboarding drop-offs](/saas-onboarding-ux-patterns/), feature adoption, support tickets, and session recordings if you have them. AI can help summarize, but your team must decide what matters.
 
 ### **Step 3: Generate options quickly**
 

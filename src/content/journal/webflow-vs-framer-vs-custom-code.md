@@ -3,6 +3,7 @@ title: "Should a startup build its website in Webflow, Framer or custom code?"
 seoTitle: "Webflow vs Framer vs Custom Code for Startups"
 description: "Webflow, Framer or custom code for a startup website? Compare CMS limits, localization, SEO and AI search, lock-in and upkeep, with a decision table."
 pubDate: 2026-11-16
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "Web Design"
 heroImage: "../../assets/journal/webflow-vs-framer-vs-custom-code/designer-two-screens.jpg"
@@ -94,6 +95,18 @@ Ask for the messaging and page copy, responsive layouts, a component library you
 If you are weighing a Webflow, Framer or custom build, our [web design service](/services/web-design/) covers all three, and we will tell you which one fits your team before we start. Not sure yet? [Book a call](/contact/).
 
 ## Frequently asked questions
+
+### How do Webflow's AI-generated components compare to Framer and code-first component libraries?
+
+All three can give you React components. What changes is where the code lives and who looks after it (checked in December 2026):
+
+**Webflow** generates a React component from a prompt inside the Components panel, taking your site's variables and classes into account, and shows its properties as settings. Webflow's own [video on AI code components](https://university.webflow.com/videos/ai-code-components-in-webflow), recorded in May 2026, lists limits: each one is a single file, and it does not connect to CMS data. For critical or reused pieces, [Webflow suggests](https://webflow.com/blog/building-with-code-components) keeping the component in your own codebase and sending it to Webflow with DevLink.
+
+**Framer** says its [AI agent can build a code component](https://www.framer.com/ai/) from a description, which you review and refine on the canvas. [Framer code components](https://www.framer.com/developers/components-introduction) are React components with visual property controls, and you can share them through a versioned URL.
+
+**Code-first libraries** such as [shadcn/ui](https://ui.shadcn.com/docs) put the component source in your own project, open to edit, and are designed so AI tools can read and change it. You get version control and code review, and you need a developer.
+
+Use the built-in AI for calculators, accordions and campaign pieces. Use a code-first library when the same components also run in your product.
 
 ### Can I move from Framer to Webflow, or the other way, later?
 

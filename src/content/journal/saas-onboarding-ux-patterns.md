@@ -3,7 +3,7 @@ title: "Why Most SaaS Products Fail at Onboarding: UX Patterns That Increase Act
 seoTitle: "SaaS Onboarding UX: Why It Fails and 8 Patterns That Work"
 description: "SaaS onboarding fails when it is built around the product, not the user. 8 onboarding UX patterns that get users to first value and raise activation."
 pubDate: 2026-02-16
-updatedDate: 2026-11-02
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/saas-onboarding-ux-patterns/f86e6b79-359c-4359-a660-0e66f1f7d16c.jpg"
@@ -303,10 +303,15 @@ If you need a clean strategy for this, our [**UX design for SaaS**](/services/pr
 
 Choose based on your product type and friction points.
 
--   If users fail to understand value, use task-driven onboarding.
--   If users drop during setup, use value-first flows and progressive disclosure.
--   If users feel overwhelmed, improve defaults and reduce early choices.
--   If users do not return, focus on activation moments and empty states.
+| What you see | Likely cause | Pattern to try first | Number to watch |
+| --- | --- | --- | --- |
+| People leave during setup | You ask for too much before giving anything back | Value-first setup, progressive disclosure | Drop-off at that step |
+| People finish the tour, then do nothing | They learned the menus, not the job | A guided first task | Activation rate |
+| People stall on a settings screen | Too many choices, or fear of breaking something | Safe defaults, reassuring microcopy | Time to first value |
+| People land on the dashboard and leave | The first screen is empty | Empty states with one next action | First key action completed |
+| People activate once and never return | The first win does not lead to a second | Rethink the activation moment, show the next task | Retention at day 7 and day 30 |
+
+Fix the row with the biggest loss first, and change one step at a time so you know what worked.
 
 You do not need every pattern. You need the right combination for your product.
 

@@ -28,7 +28,7 @@ Nuestra [guía de diseño web para startups](/es/blog/diseno-web-para-startups/)
 
 ## ¿Qué pasa fuera de tu sitio?
 
-Esta parte suele pesar más. Completa tus perfiles en los directorios de reseñas que usan tus compradores, con la misma descripción que tu sitio, y pide reseñas a clientes reales. Publica comparativas honestas con criterios claros, como nuestra [lista de agencias de UX para B2B SaaS](/es/blog/mejores-agencias-diseno-ux-b2b-saas/), y pide que te consideren en las listas que publican otros. Los posts del founder en LinkedIn y las respuestas útiles en Reddit suman lugares donde tu nombre aparece junto al problema que resuelves.
+Esta parte suele pesar más. Completa tus perfiles en los directorios de reseñas que usan tus compradores, con la misma descripción que tu sitio, y pide reseñas a clientes reales. Publica comparativas honestas con criterios claros, como nuestra [lista de agencias de UX para B2B SaaS](/es/blog/mejores-agencias-diseno-ux-b2b-saas/) o nuestra comparativa de [agencias de diseño web para startups de IA](/es/blog/mejores-agencias-diseno-web-startups-ia/), y pide que te consideren en las listas que publican otros. Los posts del founder en LinkedIn y las respuestas útiles en Reddit suman lugares donde tu nombre aparece junto al problema que resuelves.
 
 Si quieres un sitio de lanzamiento pensado con esto en mente, nuestro [servicio de diseño web](/es/servicios/diseno-web/) es un buen punto de partida.
 
