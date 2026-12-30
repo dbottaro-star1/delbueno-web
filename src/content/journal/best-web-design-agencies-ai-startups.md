@@ -87,7 +87,7 @@ At launch, usually yes. [Web design and development for startups](/web-design-fo
 ![Laptop on a concrete ledge showing a dark startup landing page with a headline and two buttons](../../assets/journal/best-web-design-agencies-ai-startups/startup-landing-page-laptop.jpg)
 
 1. **Ask for the AI site closest to yours**, same buyer and stage, and what the agency would change on it now.
-2. **Send everyone the same brief.** Our guide on [how to brief a design agency](/how-to-brief-a-design-agency/) lists what to include.
+2. **Send everyone the same brief.** Our guide on [how to brief a design agency](/how-to-brief-a-design-agency/) lists what to include, and our breakdown of [SaaS landing page sections](/saas-landing-page-anatomy/) helps you plan the page.
 3. **Ask who edits the site after launch**, and how long a headline change takes.
 4. **Check the overlap:** time zone, who joins your calls and when first designs arrive.
 
