@@ -87,7 +87,7 @@ Al lanzar, casi siempre sí. El diseño y desarrollo web para startups avanza m�
 ![Laptop sobre un muro de concreto mostrando la landing page oscura de una startup con un titular y dos botones](../../assets/journal/best-web-design-agencies-ai-startups/startup-landing-page-laptop.jpg)
 
 1. **Pide el sitio de IA más parecido al tuyo**, mismo comprador y misma etapa, y qué cambiaría la agencia hoy.
-2. **Manda a todas el mismo brief.** Nuestra guía sobre [cómo preparar el brief para una agencia de diseño](/how-to-brief-a-design-agency/) (en inglés) enumera qué incluir.
+2. **Manda a todas el mismo brief.** Nuestra guía sobre [cómo preparar el brief para una agencia de diseño](/how-to-brief-a-design-agency/) (en inglés) enumera qué incluir, y nuestra guía sobre [las secciones de una landing page SaaS](/es/blog/anatomia-landing-page-saas/) te ayuda a planear la página.
 3. **Pregunta quién edita el sitio después del lanzamiento** y cuánto tarda cambiar un titular.
 4. **Revisa la coincidencia:** zona horaria, quién participa de tus llamadas y cuándo llegan los primeros diseños.
 

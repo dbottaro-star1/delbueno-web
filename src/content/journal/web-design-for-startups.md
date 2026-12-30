@@ -72,6 +72,8 @@ Then test it. Show the top of the page to five people from your market for five 
 - **Show the real product.** For B2B, actual screenshots build more confidence than abstract illustrations.
 - **Mobile that works:** plenty of first visits come from a link opened on a phone.
 
+For the page itself, section by section, read [what a SaaS landing page should include to convert](/saas-landing-page-anatomy/).
+
 ## How do you make a startup website ready for SEO and AI search?
 
 Google and AI assistants such as ChatGPT, Perplexity and Gemini favor pages that answer questions clearly and are easy to parse. The basics:

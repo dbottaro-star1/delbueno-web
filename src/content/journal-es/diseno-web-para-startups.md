@@ -72,6 +72,8 @@ Después, pruébalo. Muestra la parte de arriba de la página a cinco personas d
 - **Muestra el producto real.** En B2B, las capturas reales generan más confianza que las ilustraciones abstractas.
 - **Un sitio móvil que funcione:** muchas primeras visitas llegan desde un enlace abierto en el teléfono.
 
+Para ver la página sección por sección, lee [qué debe incluir una landing page SaaS para convertir](/es/blog/anatomia-landing-page-saas/).
+
 ## ¿Cómo preparas el sitio de una startup para el SEO y la búsqueda con IA?
 
 Google y asistentes de IA como ChatGPT, Perplexity y Gemini favorecen las páginas que responden preguntas con claridad y son fáciles de interpretar. Lo básico:
