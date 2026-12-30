@@ -50,5 +50,11 @@
     "simple-icons": "16.35.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "8.72.0"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2",
+    "semver": "7.8.6"
   }
 }
