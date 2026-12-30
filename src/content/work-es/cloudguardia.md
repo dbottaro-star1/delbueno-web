@@ -22,7 +22,7 @@ gallery:
   - src: "../../assets/work/cloudguardia/CloudGuardia-Repository-Manager-Dashboard-_-Alert.png"
     alt: "Dashboard de monitoreo de CloudGuardia con un banner de alerta, un gráfico de rendimiento, un gráfico de anillo de repositorios en riesgo y un registro de actividad"
 year: 2024
-order: 1
+order: 5
 ---
 
 ## Resumen

@@ -28,7 +28,7 @@ gallery:
   - src: "../../assets/work/shay/Web-comercio-1-2.jpg"
     alt: "Secciones del sitio de Shay para comercios con funciones clave, un gráfico de actividad de clientes, planes de precios y testimonios"
 year: 2026
-order: 5
+order: 9
 ---
 
 ## Resumen

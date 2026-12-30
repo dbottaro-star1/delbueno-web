@@ -10,6 +10,10 @@ dist/
 
 # Private working notes (old-site audit, spam URLs). Never publish.
 research/
+# Unreleased case studies (client agreements). This repository is public, so they stay on disk until launch.
+src/content/work/_*
+src/content/work-es/_*
+src/assets/work/_*/
 # Local Claude settings stay private; project skills are shared.
 .claude/*
 !.claude/skills/

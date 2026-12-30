@@ -24,7 +24,7 @@ gallery:
   - src: "../../assets/work/flapz/Flapz-3.png"
     alt: "Sección de Flapz que compara vuelos privados con vuelos de asiento, con un formulario para descargar el catálogo de aeronaves"
 year: 2024
-order: 2
+order: 6
 testimonial:
   quote: "Trabajar con delbueno™ Studio fue un placer de principio a fin. Capturaron a la perfección la esencia de nuestra marca en el diseño, y la experiencia de usuario que crearon para nuestra app móvil superó todas las expectativas. Ahora estamos listos para el éxito, y todo empezó con una alianza fantástica."
   name: "Ionatan G."

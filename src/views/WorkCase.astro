@@ -3,7 +3,10 @@ import type { ImageMetadata } from 'astro';
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Recognition from '../components/Recognition.astro';
 import TranslatedNote from '../components/TranslatedNote.astro';
+import CaseSignature from '../components/work/CaseSignature.astro';
+import CaseStory from '../components/work/CaseStory.astro';
 import Closer from '../components/work/Closer.astro';
 import Metric from '../components/work/Metric.astro';
 import { CONCEPT_SLUGS, splitMetric } from '../components/work/metric';
@@ -240,6 +243,10 @@ const creativeWork = {
       </div>
     </section>
 
+    {data.theme && data.signature && (
+      <CaseSignature theme={data.theme} heading={data.signature.heading} text={data.signature.text} />
+    )}
+
     <!-- ================= body ================= -->
     <section class="cs-body" aria-label={c.body}>
       <div class="wk-wrap cs-body__grid">
@@ -262,6 +269,8 @@ const creativeWork = {
         </div>
       </div>
     </section>
+
+    {data.theme && data.story && <CaseStory theme={data.theme} story={data.story} />}
 
     <!-- ================= gallery ================= -->
     {rows.length > 0 && (
@@ -364,6 +373,19 @@ const creativeWork = {
       </section>
     )}
 
+    <!-- ================= studio awards ================= -->
+    <section class="cs-aw" aria-labelledby="cs-aw-h">
+      <div class="wk-wrap">
+        <p class="wk-tag" data-rv>
+          {c.awards.tag}
+        </p>
+        <h2 class="cs-aw__h" id="cs-aw-h" data-split>
+          {c.awards.heading}
+        </h2>
+        <Recognition lang={lang} height={88} class="cs-aw__row" />
+      </div>
+    </section>
+
     <!-- ================= next project ================= -->
     {next && (
       <section class="cs-next" aria-labelledby="cs-next-h">
@@ -372,7 +394,7 @@ const creativeWork = {
             <p class="wk-tag">{c.next}</p>
           </div>
           <div class="wk-wrap">
-            <h2 class="cs-next__h" id="cs-next-h">
+            <h2 class="cs-next__h" id="cs-next-h" style={`--len:${next.data.client.length}`}>
               <span class="cs-next__name" data-next-name>
                 {next.data.client}
               </span>

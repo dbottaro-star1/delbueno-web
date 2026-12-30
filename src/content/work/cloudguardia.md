@@ -21,7 +21,7 @@ gallery:
   - src: "../../assets/work/cloudguardia/CloudGuardia-Repository-Manager-Dashboard-_-Alert.png"
     alt: "CloudGuardia monitoring dashboard with an alert banner, performance chart, repositories at risk donut chart and activity log"
 year: 2024
-order: 1
+order: 5
 legacyPath: "/cloudguardia-saas-ux-design/"
 ---
 

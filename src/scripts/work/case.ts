@@ -9,6 +9,8 @@
  */
 import { SplitText } from 'gsap/SplitText';
 import { whenMotionReady, type Motion } from '../motion';
+import { initSignature } from './signature';
+import { initStory } from './story';
 import { $, $$, countUp, failSafe, revealFade, revealLines, revealMedia, whenFontsReady } from './common';
 
 /* ---------- section index: highlight the section being read ---------- */
@@ -108,6 +110,29 @@ function init(m: Motion): void {
   if (words) lightWords(m, words);
   const quote = $('[data-quote]');
   if (quote) lightWords(m, quote, 0.2);
+
+  /* ---------- client signature and screen story ---------- */
+  initSignature(m);
+  initStory();
+
+  /* ---------- studio awards: badges rise one after the other ---------- */
+  const badges = $$('.cs-aw__row > li');
+  if (badges.length) {
+    gsap.fromTo(
+      badges,
+      { opacity: 0, y: 36, rotate: -4 },
+      {
+        opacity: 1,
+        y: 0,
+        rotate: 0,
+        duration: 1.1,
+        stagger: 0.09,
+        ease: 'back.out(1.6)',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: badges[0], start: 'top 92%', once: true },
+      },
+    );
+  }
 
   /* ---------- body ---------- */
   $$('.cs-prose > h2').forEach((h) => revealLines(m, h, { start: 'top 88%' }));

@@ -1,0 +1,106 @@
+---
+/** 152 devices gather into 11 zones, then a path lights up. Zone sizes are the ones in the product's demo estate. */
+const zones = [
+  { x: 70, y: 90, n: 18 },
+  { x: 225, y: 90, n: 22 },
+  { x: 380, y: 90, n: 9 },
+  { x: 535, y: 90, n: 20 },
+  { x: 690, y: 90, n: 16 },
+  { x: 70, y: 260, n: 14 },
+  { x: 225, y: 260, n: 13 },
+  { x: 380, y: 260, n: 8 },
+  { x: 535, y: 260, n: 11 },
+  { x: 690, y: 260, n: 6 },
+  { x: 380, y: 430, n: 15 },
+];
+const links = [
+  [0, 1],
+  [1, 2],
+  [2, 3],
+  [3, 4],
+  [0, 5],
+  [1, 6],
+  [1, 7],
+  [2, 7],
+  [3, 8],
+  [3, 7],
+  [4, 9],
+  [5, 6],
+  [6, 7],
+  [7, 8],
+  [8, 9],
+  [7, 10],
+  [5, 10],
+  [8, 10],
+];
+const path = [5, 1, 7, 10, 8, 9];
+/* Small seeded generator: the scattered start must be the same on every build. */
+let seed = 11;
+const random = () => {
+  seed = (seed * 16807) % 2147483647;
+  return seed / 2147483647;
+};
+/* Sunflower spacing keeps the devices of a zone evenly spread inside its circle. */
+const dots = zones.flatMap((z) =>
+  Array.from({ length: z.n }, (_, i) => {
+    const r = 48 * Math.sqrt((i + 0.5) / z.n);
+    const a = i * 2.39996;
+    const x = z.x + Math.cos(a) * r;
+    const y = z.y + Math.sin(a) * r;
+    return { x, y, dx: random() * 760 - x, dy: random() * 520 - y };
+  }),
+);
+const f = (n: number) => n.toFixed(1);
+---
+
+<svg viewBox="0 0 760 520">
+  <g stroke="var(--brand-soft)" stroke-width="2">
+    {links.map(([a, b]) => (
+      <line data-link x1={zones[a].x} y1={zones[a].y} x2={zones[b].x} y2={zones[b].y}></line>
+    ))}
+  </g>
+  <polyline
+    data-path
+    data-stops={path.map((i) => `${zones[i].x - zones[path[0]].x},${zones[i].y - zones[path[0]].y},${i}`).join(' ')}
+    points={path.map((i) => `${zones[i].x},${zones[i].y}`).join(' ')}
+    fill="none"
+    stroke="var(--brand-accent)"
+    stroke-width="5"
+    stroke-linejoin="round"
+    pathLength="1"
+    stroke-dasharray="1"
+  ></polyline>
+  <circle
+    data-packet
+    cx={zones[path[0]].x}
+    cy={zones[path[0]].y}
+    r="11"
+    fill="var(--brand-accent)"
+    opacity="0"
+  ></circle>
+  {zones.map((z) => (
+    <circle data-zone cx={z.x} cy={z.y} r="58" fill="#0d2c44" stroke="var(--brand-soft)" stroke-width="2"></circle>
+  ))}
+  <g fill="var(--brand-accent)" data-dots opacity="0.34">
+    {dots.map((d) => (
+      <rect data-dot={`${f(d.dx)},${f(d.dy)}`} x={f(d.x - 4)} y={f(d.y - 4)} width="8" height="8" rx="2"></rect>
+    ))}
+  </g>
+  <g
+    fill="var(--brand-ink)"
+    stroke="#0d2c44"
+    stroke-width="12"
+    stroke-linejoin="round"
+    paint-order="stroke"
+    text-anchor="middle"
+    font-family="var(--display)"
+    font-weight="800"
+    font-size="36"
+  >
+    {zones.map((z) => (
+      <text data-count-zone x={z.x} y={z.y + 13}>
+        {z.n}
+      </text>
+    ))}
+  </g>
+</svg>

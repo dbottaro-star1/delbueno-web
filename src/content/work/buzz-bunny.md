@@ -23,7 +23,7 @@ gallery:
   - src: "../../assets/work/buzz-bunny/Buzz-Desktop-1.png"
     alt: "Buzz Bunny website hero with the headline Where would you invest if you could predict the future, and a phone showing top gainers"
 year: 2025
-order: 3
+order: 7
 legacyPath: "/buzz-mobile-app-design/"
 ---
 

@@ -149,9 +149,9 @@ export const industries: Industry[] = [
       'Posture and risk dashboards',
       'Policy and permission editors',
     ],
-    cases: ['cloudguardia'],
+    cases: ['cloudguardia', 'opinnate'],
     casesNote:
-      'CloudGuardia is a cloud security platform, with a risk score, an alert banner and a repository manager. User satisfaction rose 42%.',
+      'CloudGuardia is a cloud security platform with a risk score and an alert banner. User satisfaction rose 42%. Opinnate manages firewall policies, and we made its map of 152 devices readable.',
     posts: [],
     readingNote:
       'Choosing a [cybersecurity UX design agency](ux-design-for-cybersecurity-startups)? Our guide for security startups compares seven, covers the UX work that matters from pre-seed to Series A and what to look for when you hire designers for a security product.',

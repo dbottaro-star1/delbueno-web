@@ -27,7 +27,7 @@ gallery:
   - src: "../../assets/work/vzari/vzari-email-verification.png"
     alt: "Vzari email verification screen over a dark photo of three people wearing glasses, with the tagline Engineered for Gaming"
 year: 2026
-order: 8
+order: 12
 legacyPath: "/vzari-glasses-for-gamers/"
 ---
 

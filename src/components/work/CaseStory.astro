@@ -1,0 +1,257 @@
+---
+/**
+ * Screens explained one by one. By default every step is a plain row (text, then its screen), which is what phones,
+ * portrait tablets and visitors with reduced motion get. On wide screens scripts/work/story.ts adds "is-live": the
+ * screens then share one sticky stage and change as the text scrolls past.
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import type { WorkEntry } from '../../lib/content';
+import './brand.css';
+
+interface Props {
+  theme: NonNullable<WorkEntry['data']['theme']>;
+  story: {
+    heading: string;
+    frame: 'phone' | 'desktop';
+    steps: { title: string; text: string; src: ImageMetadata; alt: string }[];
+  };
+}
+const { theme, story } = Astro.props;
+const phone = story.frame === 'phone';
+---
+
+<section
+  class={`st st--${story.frame} brand--${theme}`}
+  aria-labelledby="st-h"
+  data-story
+  style={`--n:${story.steps.length}`}
+>
+  <div class="wk-wrap">
+    <h2 class="st-h" id="st-h" data-split>
+      {story.heading}
+    </h2>
+    <div class="st-grid">
+      {story.steps.map((step, i) => (
+        <div class="st-step" data-step>
+          <div class="st-text" data-step-text style={`--row:${i + 1}`}>
+            <span class="st-num" aria-hidden="true">
+              {i + 1}
+            </span>
+            <h3 class="st-t">{step.title}</h3>
+            <p class="st-p">{step.text}</p>
+          </div>
+          <figure class="st-fig" data-step-fig>
+            <div class="st-frame">
+              <Image
+                class="st-img"
+                src={step.src}
+                alt={step.alt}
+                widths={phone ? [360, 669] : [640, 960, 1140]}
+                sizes={
+                  phone
+                    ? '(min-width: 1000px) 340px, 300px'
+                    : '(min-width: 1440px) 740px, (min-width: 1000px) 54vw, 100vw'
+                }
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </figure>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .st {
+    padding-block: clamp(64px, 9vw, 140px);
+    border-top: 1px solid var(--line);
+  }
+
+  .st-h {
+    max-width: 13em;
+    font: 800 clamp(2rem, 1.2rem + 2.8vw, 4rem) / 0.98 var(--display);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .st-grid {
+    display: grid;
+    gap: clamp(56px, 9vw, 104px);
+    margin-top: clamp(40px, 6vw, 80px);
+  }
+
+  .st-step {
+    display: grid;
+    gap: 28px;
+    min-width: 0;
+  }
+
+  .st-num {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line-2);
+    border-radius: 50%;
+    font: 500 0.9375rem / 1 var(--mono);
+  }
+
+  .st-t {
+    margin-top: 20px;
+    font: 700 clamp(1.4rem, 1.1rem + 1.2vw, 2.25rem) / 1.08 var(--display);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .st-p {
+    max-width: 34em;
+    margin-top: 14px;
+    color: rgb(242 242 245 / 0.76);
+    font-size: var(--fs-md);
+    line-height: 1.55;
+  }
+
+  .st-fig {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    margin: 0;
+    padding: clamp(14px, 3.4vw, 44px);
+    border-radius: 20px;
+    background: var(--brand-stage);
+    overflow: hidden;
+  }
+
+  .st-frame {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 30px 70px rgb(5 5 32 / 0.4);
+  }
+
+  .st--phone .st-frame {
+    width: min(100%, 300px);
+    padding: 8px;
+    border-radius: 42px;
+    background: #0c0c12;
+  }
+
+  .st-img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .st--phone .st-img {
+    border-radius: 34px;
+  }
+
+  @media (min-width: 700px) {
+    .st-step {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: var(--gap);
+      align-items: center;
+    }
+  }
+
+  /* One sticky stage. Each step dissolves into the grid so its screen can span every row. */
+  @media (min-width: 1000px) and (min-height: 600px) {
+    .st.is-live .st-grid {
+      --stage: min(76svh, 760px);
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 0 clamp(32px, 5vw, 88px);
+      margin-top: 0;
+    }
+
+    .st.is-live .st-step {
+      display: contents;
+    }
+
+    .st.is-live .st-text {
+      grid-column: 1;
+      grid-row: var(--row);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 86svh;
+      opacity: 0.4;
+      transition: opacity 0.6s var(--out);
+    }
+
+    .st.is-live .st-text.is-on {
+      opacity: 1;
+    }
+
+    .st.is-live .st-num {
+      transition:
+        background 0.5s,
+        border-color 0.5s,
+        color 0.5s;
+    }
+
+    .st.is-live .st-text.is-on .st-num {
+      border-color: var(--brand-accent);
+      background: var(--brand-accent);
+      color: #0a0a0f;
+    }
+
+    .st.is-live .st-fig {
+      position: sticky;
+      top: calc((100svh - var(--stage) + var(--nav-h)) / 2);
+      grid-column: 2;
+      grid-row: 1 / span var(--n);
+      align-self: start;
+      height: var(--stage);
+      margin-top: calc((86svh - var(--stage)) / 2);
+      opacity: 0;
+      visibility: hidden;
+      transition:
+        opacity 0.6s var(--out),
+        visibility 0.6s;
+    }
+
+    .st.is-live .st-fig.is-on {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .st.is-live .st-frame {
+      transition: transform 1s var(--out);
+    }
+
+    .st--phone.is-live .st-frame {
+      width: auto;
+      height: calc(var(--stage) - 2 * clamp(14px, 3.4vw, 44px));
+    }
+
+    .st--phone.is-live .st-img {
+      width: auto;
+      height: 100%;
+    }
+
+    /* Phones slide up through the stage. Desktop screens zoom, so moving on feels like going deeper. */
+    .st--phone.is-live .st-frame {
+      transform: translateY(18%);
+    }
+
+    .st--phone.is-live .st-fig.is-past .st-frame {
+      transform: translateY(-18%);
+    }
+
+    .st--desktop.is-live .st-frame {
+      transform: scale(0.84);
+    }
+
+    .st--desktop.is-live .st-fig.is-past .st-frame {
+      transform: scale(1.14);
+    }
+
+    .st.is-live .st-fig.is-on .st-frame {
+      transform: none;
+    }
+  }
+</style>

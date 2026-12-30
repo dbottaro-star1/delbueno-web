@@ -1,0 +1,96 @@
+---
+/**
+ * Full-width band in the client's own colors with one idea from the project, drawn and animated.
+ * The markup holds the finished drawing, so it reads the same without JavaScript or with reduced motion;
+ * scripts/work/signature.ts plays it back from its starting state as the band scrolls in.
+ */
+import type { WorkEntry } from '../../lib/content';
+import Rays from './signatures/Rays.astro';
+import Tasks from './signatures/Tasks.astro';
+import Threads from './signatures/Threads.astro';
+import Zones from './signatures/Zones.astro';
+import './brand.css';
+
+interface Props {
+  theme: NonNullable<WorkEntry['data']['theme']>;
+  heading: string;
+  text: string;
+}
+const { theme, heading, text } = Astro.props;
+
+const Drawing = { rays: Rays, tasks: Tasks, threads: Threads, zones: Zones }[theme];
+---
+
+<section class={`sg brand--${theme}`} aria-labelledby="sg-h" data-signature={theme}>
+  <div class="wk-wrap sg-grid">
+    <div class="sg-copy">
+      <h2 class="sg-h" id="sg-h" data-split>
+        {heading}
+      </h2>
+      <p class="sg-p" data-rv>
+        {text}
+      </p>
+    </div>
+    <div class="sg-art" aria-hidden="true" data-art>
+      <Drawing />
+    </div>
+  </div>
+</section>
+
+<style>
+  .sg {
+    position: relative;
+    overflow: clip;
+    padding-block: clamp(72px, 10vw, 168px);
+    background: var(--brand-bg);
+    color: var(--brand-ink);
+  }
+
+  .sg-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gap);
+    row-gap: clamp(40px, 7vw, 72px);
+    align-items: center;
+  }
+
+  .sg-copy {
+    grid-column: 1 / 6;
+  }
+
+  .sg-h {
+    font: 800 clamp(2rem, 1.1rem + 3.4vw, 4.5rem) / 0.98 var(--display);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .sg-p {
+    max-width: 34em;
+    margin-top: clamp(20px, 2.4vw, 36px);
+    font-size: var(--fs-md);
+    line-height: 1.55;
+  }
+
+  .sg-art {
+    grid-column: 6 / 13;
+  }
+
+  .sg-art :global(svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  @media (max-width: 999px) {
+    .sg-copy,
+    .sg-art {
+      grid-column: 1 / -1;
+    }
+
+    .sg-art {
+      width: min(100%, 720px);
+      margin-inline: auto;
+    }
+  }
+</style>
