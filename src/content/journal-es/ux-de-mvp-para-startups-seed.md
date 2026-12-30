@@ -112,7 +112,7 @@ No uno completo. Empieza con tokens de color, tipografía y espaciado y con los 
 
 ### ¿Qué métrica importa más en un MVP en etapa seed?
 
-La tasa de activación: el porcentaje de cuentas nuevas que completan tu acción de primer valor. Combínala con el tiempo hasta el valor y la retención de la primera semana, y revisa las tres cada semana.
+La tasa de activación: el porcentaje de cuentas nuevas que completan tu acción de primer valor. Combínala con el tiempo hasta el valor y la retención de la primera semana, y revisa las tres cada semana. Nuestra guía para [elegir métricas de UX](/ux-metrics-that-matter-2/) (en inglés) muestra cómo calcular cada una.
 
 ### ¿Qué tipo de agencia de diseño le conviene a una startup que acaba de levantar una ronda seed?
 

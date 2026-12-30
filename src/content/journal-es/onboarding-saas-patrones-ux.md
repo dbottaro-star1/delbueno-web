@@ -3,7 +3,7 @@ title: "Por qué la mayoría de los SaaS fallan en el onboarding: patrones de UX
 seoTitle: "Cómo mejorar el UX del onboarding SaaS y la activación"
 description: "El onboarding de la mayoría de los SaaS se diseña en torno al producto, no al usuario. Patrones de UX que corrigen el abandono y llevan al primer valor."
 pubDate: 2026-02-16
-updatedDate: 2026-11-02
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "B2B SaaS"
 heroImage: "../../assets/journal/saas-onboarding-ux-patterns/f86e6b79-359c-4359-a660-0e66f1f7d16c.jpg"
@@ -303,10 +303,15 @@ Si necesitas una estrategia limpia para esto, nuestros proyectos de [**diseño U
 
 Elige según el tipo de producto y los puntos de fricción.
 
--   Si los usuarios no logran entender el valor, usa un onboarding orientado a tareas.
--   Si los usuarios abandonan durante la configuración, usa flujos que prioricen el valor y revelación progresiva.
--   Si los usuarios se sienten abrumados, mejora los valores predeterminados y reduce las decisiones iniciales.
--   Si los usuarios no regresan, enfócate en los momentos de activación y en los estados vacíos.
+| Qué ves | Causa probable | Patrón para probar primero | Número a seguir |
+| --- | --- | --- | --- |
+| La gente se va durante la configuración | Pides demasiado antes de dar algo a cambio | Configuración que prioriza el valor, revelación progresiva | Abandono en ese paso |
+| Terminan el recorrido y después no hacen nada | Aprendieron los menús, no la tarea | Una primera tarea guiada | Tasa de activación |
+| Se detienen en una pantalla de ajustes | Demasiadas opciones, o miedo a romper algo | Valores predeterminados seguros, microcopy que da tranquilidad | Tiempo hasta el primer valor |
+| Llegan al dashboard y se van | La primera pantalla está vacía | Estados vacíos con una sola acción siguiente | Primera acción clave completada |
+| Se activan una vez y no vuelven | El primer logro no lleva a un segundo | Repensar el momento de activación, mostrar la próxima tarea | Retención al día 7 y al día 30 |
+
+Corrige primero la fila con la mayor pérdida y cambia un paso a la vez, para saber qué funcionó.
 
 No necesitas todos los patrones. Necesitas la combinación correcta para tu producto.
 

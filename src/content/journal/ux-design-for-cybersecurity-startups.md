@@ -131,7 +131,7 @@ Not always, but the team needs to have shipped dense, high-stakes interfaces bef
 
 ### What should a design agency deliver for a security MVP?
 
-The onboarding and first integration, the alert queue, one investigation view, the main dashboard, and every empty, loading and error state, plus a small component library engineers can build from. A full design system and polished executive reporting can wait.
+The onboarding and first integration, the alert queue, one investigation view, the main dashboard, and every empty, loading and error state, plus a small component library engineers can build from. A full design system and polished executive reporting can wait. For the first-run part, see our [SaaS onboarding UX patterns](/saas-onboarding-ux-patterns/).
 
 ### Is this list a ranking?
 

@@ -189,7 +189,7 @@ export const servicesEs: Record<Service['slug'], ServiceText> = {
       text: 'Conceptos en 48 horas y después construcción en la plataforma que mejor le queda a tu equipo. Los proyectos de animación toman de 2 a 6 semanas.',
     },
     readingNote:
-      '¿Estás planeando un sitio de lanzamiento? Nuestra guía de [diseño web para startups](web-design-for-startups) cubre las páginas que necesita, qué incluyen el diseño y el desarrollo, y cómo elegir entre Webflow, Framer y código propio.',
+      '¿Estás planeando un sitio de lanzamiento? Nuestra guía de [diseño web para startups](web-design-for-startups) cubre las páginas que necesita, qué incluyen el diseño y el desarrollo, y cómo elegir entre Webflow, Framer y código propio. ¿Lanzas un producto de IA? Compara [agencias de diseño web para startups de IA](best-web-design-agencies-ai-startups).',
     faqs: [
       {
         q: '¿En qué plataformas construyen?',

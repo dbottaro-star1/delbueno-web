@@ -135,7 +135,7 @@ No siempre, pero el equipo tiene que haber entregado antes interfaces densas y d
 
 ### ¿Qué debería entregar una agencia de diseño para un MVP de seguridad?
 
-El onboarding y la primera integración, la cola de alertas, una vista de investigación, el dashboard principal y todos los estados vacíos, de carga y de error, más una pequeña librería de componentes con la que ingeniería pueda construir. El design system completo y los reportes ejecutivos pulidos pueden esperar.
+El onboarding y la primera integración, la cola de alertas, una vista de investigación, el dashboard principal y todos los estados vacíos, de carga y de error, más una pequeña librería de componentes con la que ingeniería pueda construir. El design system completo y los reportes ejecutivos pulidos pueden esperar. Para la parte del primer uso, mira nuestros [patrones de UX para el onboarding SaaS](/es/blog/onboarding-saas-patrones-ux/).
 
 ### ¿Esta lista es un ranking?
 

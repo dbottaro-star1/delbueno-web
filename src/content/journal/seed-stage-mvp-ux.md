@@ -112,7 +112,7 @@ Not a full one. Start with tokens for color, type and spacing plus the handful o
 
 ### Which metric matters most for a seed-stage MVP?
 
-Activation rate: the share of new accounts that complete your first-value action. Pair it with time to value and week 1 retention, and review all three every week.
+Activation rate: the share of new accounts that complete your first-value action. Pair it with time to value and week 1 retention, and review all three every week. Our guide to [choosing UX metrics](/ux-metrics-that-matter-2/) shows how to calculate each one.
 
 ### What kind of design agency fits a startup that just raised a seed round?
 

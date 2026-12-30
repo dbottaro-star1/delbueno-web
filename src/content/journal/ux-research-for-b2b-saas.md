@@ -52,9 +52,9 @@ When tradeoffs appear, use a simple rubric. Prioritize fixes that reduce time to
 
 ## **Metrics that make leaders care**
 
-Leaders want to see numbers. Pick a small set that tell the right story. First run success rate. Time to first meaningful action. Steps from alert to resolution. Support volume tied to setup and navigation. Share a baseline before the work begins. Share an update two weeks after each set of changes goes live. Tie the trend to clips or quotes that illustrate why the change worked. When the numbers move, the habit of **UX research for B2B SaaS** becomes obvious even to teams who did not attend the sessions.
+Leaders want to see numbers. Pick a small set that tell the right story (our guide shows [how to prioritize UX metrics](/ux-metrics-that-matter-2/)). First run success rate. Time to first meaningful action. Steps from alert to resolution. Support volume tied to setup and navigation. Share a baseline before the work begins. Share an update two weeks after each set of changes goes live. Tie the trend to clips or quotes that illustrate why the change worked. When the numbers move, the habit of **UX research for B2B SaaS** becomes obvious even to teams who did not attend the sessions.
 
-You can also run a simple activation cohort view. Compare users who saw the new onboarding flow with users who did not. If the new flow shortens time to value, the impact will show up as faster progression through the early tasks that predict retention. That evidence helps secure time for the next research cycle and raises the profile of **enterprise UX research** across the company.
+You can also run a simple activation cohort view. Compare users who saw the new [SaaS onboarding flow](/saas-onboarding-ux-patterns/) with users who did not. If the new flow shortens time to value, the impact will show up as faster progression through the early tasks that predict retention. That evidence helps secure time for the next research cycle and raises the profile of **enterprise UX research** across the company.
 
 ## **A short scenario that shows the difference**
 

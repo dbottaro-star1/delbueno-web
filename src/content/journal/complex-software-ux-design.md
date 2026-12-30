@@ -245,7 +245,7 @@ Start with one critical workflow.
 
 Complex platforms can feel overwhelming to fix because there is so much surface area. The fastest wins usually come from focusing on:
 
--   The workflow tied to onboarding and activation
+-   The workflow tied to [onboarding and activation](/saas-onboarding-ux-patterns/)
 -   The workflow tied to renewals and long-term retention
 -   The workflow tied to high-value daily usage
 

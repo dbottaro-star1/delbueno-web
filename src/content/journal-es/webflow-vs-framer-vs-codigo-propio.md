@@ -3,6 +3,7 @@ title: "¿Tu startup debería hacer su sitio web en Webflow, Framer o código pr
 seoTitle: "Webflow vs Framer vs código propio para startups"
 description: "¿Webflow, Framer o código propio para el sitio de tu startup? Comparamos CMS, idiomas, SEO y búsqueda con IA, dependencia y mantenimiento, con una tabla."
 pubDate: 2026-11-16
+updatedDate: 2026-12-30
 author: "Dani Bottaro"
 category: "Diseño web"
 heroImage: "../../assets/journal/webflow-vs-framer-vs-custom-code/designer-two-screens.jpg"
@@ -94,6 +95,18 @@ Pide el mensaje y los textos de cada página, diseños que funcionen en todas la
 Si buscas una agencia de diseño y desarrollo web para startups que trabaje con Webflow, Framer o código propio, en Uruguay o en cualquier parte de Latinoamérica, nuestro [servicio de diseño web](/es/servicios/diseno-web/) cubre las tres, y te decimos cuál le conviene a tu equipo antes de empezar. Trabajamos desde Punta del Este en horario de Estados Unidos. ¿Todavía no lo tienes claro? [Escríbenos](/es/contacto/).
 
 ## Preguntas frecuentes
+
+### ¿Cómo se comparan los componentes generados con IA de Webflow con Framer y las librerías de componentes en código?
+
+Los tres caminos te pueden dar componentes de React. Lo que cambia es dónde vive el código y quién lo cuida (revisado en diciembre de 2026):
+
+**Webflow** genera un componente de React a partir de un prompt en el panel de componentes, tiene en cuenta las variables y clases de tu sitio y muestra sus propiedades como ajustes. El [video de Webflow sobre componentes de código con IA](https://university.webflow.com/videos/ai-code-components-in-webflow) (en inglés), grabado en mayo de 2026, aclara los límites: cada uno es un solo archivo y no se conecta con los datos del CMS. Para piezas críticas o que se reutilizan, [Webflow sugiere](https://webflow.com/blog/building-with-code-components) mantener el componente en tu propio código y enviarlo a Webflow con DevLink.
+
+**Framer** dice que su [agente de IA puede construir un componente de código](https://www.framer.com/ai/) a partir de una descripción, y tú lo revisas y ajustas en el lienzo. Los [componentes de código de Framer](https://www.framer.com/developers/components-introduction) son componentes de React con controles visuales de propiedades, y se pueden compartir con una URL versionada.
+
+**Las librerías en código** como [shadcn/ui](https://ui.shadcn.com/docs) ponen el código fuente del componente en tu propio proyecto, listo para editar, y están pensadas para que las herramientas de IA puedan leerlo y cambiarlo. Ganas control de versiones y revisión de código, y necesitas un desarrollador.
+
+Usa la IA integrada para calculadoras, acordeones y piezas de campaña. Usa una librería en código cuando los mismos componentes también corren en tu producto.
 
 ### ¿Puedo pasar de Framer a Webflow, o al revés, más adelante?
 
