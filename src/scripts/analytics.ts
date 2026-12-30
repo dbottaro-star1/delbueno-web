@@ -11,6 +11,11 @@
  *     Control. It loads from bzrcdn.openai.com and reports to bzr.openai.com. Docs:
  *     https://developers.openai.com/ads/measurement-pixel
  *
+ *   - Meta Pixel: measures which visits from ads on Facebook and Instagram end in a request (see trackConversion). Sets
+ *     first party cookies (_fbp, _fbc), so it is also skipped with Global Privacy Control. Automatic event detection is
+ *     off (autoConfig), so it only sends the events listed here, never button texts or form fields. It loads from
+ *     connect.facebook.net and reports to www.facebook.com.
+ *
  * All vendor snippets are moved into this bundled module, so they need no inline script and no new CSP hash. The hosts
  * they use are listed in security/csp.json. Nothing here runs outside the production domain: previews, localhost and
  * the dev server never load either tool. (Cloudflare Web Analytics is the third tool; Cloudflare injects it at the
@@ -23,8 +28,19 @@ const HOTJAR_SNIPPET_VERSION = 6;
 const UMAMI_WEBSITE_ID = '676bd6aa-68b4-482c-834d-8bc45ad807e7';
 /** Pixel ID from OpenAI Ads Manager, Conversions, Data Source. Empty means the pixel does not load. */
 const OPENAI_PIXEL_ID = '7wedYDL5oAEYhHqRCUse44';
+/** Dataset "delbueno Studio Pixel" in Meta Events Manager. Empty means the pixel does not load. */
+const META_PIXEL_ID = '1869415723675162';
 
 type OaiqQueue = ((...args: unknown[]) => void) & { q: unknown[][] };
+
+/** Shape of Meta's own queue: fbevents.js replays `queue` and then takes over through `callMethod`. */
+type FbqQueue = ((...args: unknown[]) => void) & {
+  callMethod?: (...args: unknown[]) => void;
+  queue: unknown[][];
+  push: FbqQueue;
+  loaded: boolean;
+  version: string;
+};
 
 type HotjarQueue = ((...args: unknown[]) => void) & { q?: unknown[][] };
 
@@ -33,6 +49,8 @@ declare global {
     umami?: { track: (event: string, data?: Record<string, string>) => void };
     hj?: HotjarQueue;
     oaiq?: OaiqQueue;
+    fbq?: FbqQueue;
+    _fbq?: FbqQueue;
     _hjSettings?: { hjid: number; hjsv: number };
   }
   interface Navigator {
@@ -77,12 +95,35 @@ function initOpenAIPixel(): void {
   window.oaiq('init', { pixelId: OPENAI_PIXEL_ID });
 }
 
+function initMetaPixel(): void {
+  if (!META_PIXEL_ID || navigator.globalPrivacyControl === true || window.fbq) return;
+  const queue = ((...args: unknown[]) => {
+    if (queue.callMethod) queue.callMethod(...args);
+    else queue.queue.push(args);
+  }) as FbqQueue;
+  queue.push = queue;
+  queue.loaded = true;
+  queue.version = '2.0';
+  queue.queue = [];
+  window.fbq = queue;
+  window._fbq ??= queue;
+  loadScript('https://connect.facebook.net/en_US/fbevents.js');
+  window.fbq('set', 'autoConfig', false, META_PIXEL_ID);
+  window.fbq('init', META_PIXEL_ID);
+  window.fbq('track', 'PageView');
+}
+
+/** Meta standard event for each conversion. */
+const META_EVENTS = { lead: 'Lead', whatsapp_click: 'Contact', booking_click: 'Schedule' } as const;
+
 /**
- * Conversion events for ChatGPT Ads. `lead` is a free audit request sent through the form (standard event
- * lead_created). WhatsApp and booking link clicks are custom events, because a click is not yet a lead.
- * Does nothing when the pixel is not loaded (other domains, Global Privacy Control, no Pixel ID).
+ * Conversion events for ChatGPT Ads and Meta Ads. `lead` is a free audit request sent through the form (standard event
+ * lead_created, Lead on Meta). WhatsApp and booking link clicks are custom events, because a click is not yet a lead
+ * (Contact and Schedule on Meta).
+ * Does nothing for a pixel that is not loaded (other domains, Global Privacy Control, no Pixel ID).
  */
 export function trackConversion(event: 'lead' | 'whatsapp_click' | 'booking_click'): void {
+  window.fbq?.('track', META_EVENTS[event]);
   if (!window.oaiq) return;
   if (event === 'lead') window.oaiq('measure', 'lead_created', { type: 'customer_action' });
   else window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: event });
@@ -90,7 +131,7 @@ export function trackConversion(event: 'lead' | 'whatsapp_click' | 'booking_clic
 
 /**
  * Click events for the weekly report: "Book a call", "WhatsApp", "Email" and "Outbound link" (with the host). The
- * booking and WhatsApp clicks also go to the OpenAI pixel. One delegated
+ * booking and WhatsApp clicks also go to the OpenAI and Meta pixels. One delegated
  * listener, so no template needs tracking attributes. Umami sends with fetch keepalive, so the event survives the
  * navigation that follows the click.
  */
@@ -118,6 +159,7 @@ export function initAnalytics(): void {
   if (!import.meta.env.PROD || __PREVIEW__) return;
   if (location.origin !== PROD_ORIGIN) return;
   initOpenAIPixel();
+  initMetaPixel();
   initUmami();
   trackClicks();
   initHotjar();
