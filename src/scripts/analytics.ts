@@ -13,8 +13,8 @@
  *
  *   - Meta Pixel: measures which visits from ads on Facebook and Instagram end in a request (see trackConversion). Sets
  *     first party cookies (_fbp, _fbc), so it is also skipped with Global Privacy Control. Automatic event detection is
- *     off (autoConfig), so it only sends the events listed here, never button texts or form fields. It loads from
- *     connect.facebook.net and reports to www.facebook.com.
+ *     off (autoConfig), so it only sends the events listed here. Advanced matching is on in Events Manager, so a sent
+ *     audit form can add a hash of the email. It loads from connect.facebook.net and reports to www.facebook.com.
  *
  * All vendor snippets are moved into this bundled module, so they need no inline script and no new CSP hash. The hosts
  * they use are listed in security/csp.json. Nothing here runs outside the production domain: previews, localhost and
