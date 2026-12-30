@@ -24,7 +24,7 @@ gallery:
   - src: "../../assets/work/uleadz/uleadz-set-jobs.png"
     alt: "Sección de la función de hojas de horas de Uleadz con una laptop que muestra una tabla de registro de tiempo"
 year: 2024
-order: 6
+order: 10
 testimonial:
   quote: "El equipo de delbueno™ Studio ha sido verdaderamente excepcional. Desde nuestra primera interacción, su comunicación rápida y cuidadosa, junto con su profundo conocimiento y su enfoque de apoyo, ha sido invaluable. Su dedicación hizo que todo el proceso de diseño y desarrollo web fuera fluido, eficiente y verdaderamente potenciador para nuestro negocio."
   name: "Yehuda L."

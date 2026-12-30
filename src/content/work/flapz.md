@@ -23,7 +23,7 @@ gallery:
   - src: "../../assets/work/flapz/Flapz-3.png"
     alt: "Flapz section comparing private flights and chair flights, with an aircraft catalog download form"
 year: 2024
-order: 2
+order: 6
 testimonial:
   quote: "Working with delbueno™ Studio was a delight from start to finish. They seamlessly captured our brand essence in the design, and the user experience they crafted for our mobile app exceeded all expectations. We're now set for success, and it all started with a fantastic partnership."
   name: "Ionatan G."

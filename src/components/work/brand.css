@@ -1,0 +1,32 @@
+/* Client colors for the case study bands, by theme (see `theme` in content.config.ts). Text on --brand-bg is checked for AA contrast. */
+.brand--zones {
+  --brand-bg: linear-gradient(150deg, #081527, #12405a);
+  --brand-ink: #f3f8fb;
+  --brand-accent: #3ddc97;
+  --brand-soft: rgb(255 255 255 / 0.32);
+  --brand-stage: linear-gradient(160deg, #0c2440, #17606f);
+}
+
+.brand--rays {
+  --brand-bg: radial-gradient(circle at 72% 50%, #3b39d6, #2826b9 45%, #1d1b95);
+  --brand-ink: #fff;
+  --brand-accent: #bef22e;
+  --brand-soft: rgb(255 255 255 / 0.28);
+  --brand-stage: linear-gradient(160deg, #4846e6, #1d1b95);
+}
+
+.brand--tasks {
+  --brand-bg: linear-gradient(150deg, #00788a, #13425a);
+  --brand-ink: #fff;
+  --brand-accent: #6fe3f0;
+  --brand-soft: rgb(255 255 255 / 0.32);
+  --brand-stage: linear-gradient(160deg, #0a93a7, #34506a);
+}
+
+.brand--threads {
+  --brand-bg: linear-gradient(140deg, #1d0a8f, #2a10b8 50%, #6a2fc4);
+  --brand-ink: #fff;
+  --brand-accent: #ff9d62;
+  --brand-soft: rgb(255 255 255 / 0.36);
+  --brand-stage: linear-gradient(160deg, #2a10b8, #7c3bd8);
+}

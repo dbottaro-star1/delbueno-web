@@ -28,7 +28,7 @@ gallery:
   - src: "../../assets/work/vzari/vzari-email-verification.png"
     alt: "Pantalla de verificación de correo de Vzari sobre una foto oscura de tres personas con lentes, con el eslogan Engineered for Gaming"
 year: 2026
-order: 8
+order: 12
 ---
 
 ## Resumen

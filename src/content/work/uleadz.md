@@ -23,7 +23,7 @@ gallery:
   - src: "../../assets/work/uleadz/uleadz-set-jobs.png"
     alt: "Uleadz timesheet feature section with a laptop showing a time tracking table"
 year: 2024
-order: 6
+order: 10
 testimonial:
   quote: "The team at delbueno™ Studio has truly been exceptional. From our first interaction, their quick and thoughtful communication, combined with their deep expertise and supportive approach, has been invaluable. Their dedication made the entire web design and development process smooth, efficient, and genuinely empowering for our business."
   name: "Yehuda L."

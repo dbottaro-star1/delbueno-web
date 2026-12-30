@@ -10,6 +10,13 @@ import { z } from 'astro/zod';
  */
 const generateId = ({ entry }: { entry: string }) => entry.replace(/\.(md|mdx)$/, '');
 
+/**
+ * Unreleased case studies are named "_<slug>.md". `npm run dev` shows them for review, and a build never loads them,
+ * so neither the page nor its images reach dist (`draft: true` hides the page but Astro still copies the images).
+ */
+const workPattern = import.meta.env.DEV ? '**/*.{md,mdx}' : '**/[^_]*.{md,mdx}';
+const workId = ({ entry }: { entry: string }) => generateId({ entry }).replace(/^_/, '');
+
 /** Fields shared by the English and Spanish case studies. */
 const workFields = (image: () => z.ZodType<ImageMetadata>) => ({
   /** The headline shown as the page H1. */
@@ -26,6 +33,18 @@ const workFields = (image: () => z.ZodType<ImageMetadata>) => ({
   cover: image(),
   coverAlt: z.string(),
   gallery: z.array(z.object({ src: image(), alt: z.string() })).optional(),
+  /** Client colors and animated drawing (components/work/signatures) for the two sections below. */
+  theme: z.enum(['zones', 'rays', 'tasks', 'threads']).optional(),
+  /** Full-width band in the client's colors with the theme's drawing. Needs `theme`. */
+  signature: z.object({ heading: z.string(), text: z.string() }).optional(),
+  /** Screens that advance with the scroll next to their explanation. `frame` is the device drawn around them. */
+  story: z
+    .object({
+      heading: z.string(),
+      frame: z.enum(['phone', 'desktop']),
+      steps: z.array(z.object({ title: z.string(), text: z.string(), src: image(), alt: z.string() })).min(2),
+    })
+    .optional(),
   testimonial: z.object({ quote: z.string(), name: z.string(), role: z.string() }).optional(),
   year: z.number(),
   order: z.number(),
@@ -33,8 +52,13 @@ const workFields = (image: () => z.ZodType<ImageMetadata>) => ({
 });
 
 const work = defineCollection({
-  loader: glob({ base: './src/content/work', pattern: '**/[^_]*.{md,mdx}', generateId }),
-  schema: ({ image }) => z.object({ ...workFields(image), legacyPath: z.string() }),
+  loader: glob({ base: './src/content/work', pattern: workPattern, generateId: workId }),
+  schema: ({ image }) =>
+    z.object({
+      ...workFields(image),
+      /** URL on the old WordPress site. Only the case studies that were migrated from it have one. */
+      legacyPath: z.string().optional(),
+    }),
 });
 
 /**
@@ -43,7 +67,7 @@ const work = defineCollection({
  * study has no Spanish twin or the other way round (see getWork in src/lib/content.ts).
  */
 const workEs = defineCollection({
-  loader: glob({ base: './src/content/work-es', pattern: '**/[^_]*.{md,mdx}', generateId }),
+  loader: glob({ base: './src/content/work-es', pattern: workPattern, generateId: workId }),
   schema: ({ image }) => z.object({ ...workFields(image), translationOf: z.string() }),
 });
 

@@ -33,6 +33,8 @@ export interface WorkCopy {
     screens: string;
     clientWords: string;
     portrait: string;
+    /** Awards band. They belong to the studio, not to the project. */
+    awards: { tag: string; heading: string };
     next: string;
     all: string;
     closer: string;
@@ -54,7 +56,7 @@ export const workCopy: Localized<WorkCopy> = {
       },
       tag: 'Work',
       heading: 'Case studies',
-      lede: 'delbueno™ Studio has published {total} case studies across cloud security, fintech, proptech, field service software, private aviation, retail, e-commerce and automotive. Each one covers the problem, what we designed and built, and the result, from a 42% satisfaction lift to onboarding completion rising from 62% to 91%.',
+      lede: 'delbueno™ Studio has published {total} case studies across cloud and network security, health software, fintech, proptech, field service software, private aviation, retail, e-commerce and automotive. Each one covers the problem, what we designed and built, and the result, from a 42% satisfaction lift to onboarding completion rising from 62% to 91%.',
       factCases: 'Case studies',
       factYears: 'Years',
       years: '{from} to {to}',
@@ -72,7 +74,7 @@ export const workCopy: Localized<WorkCopy> = {
       yearConcept: 'Year, concept',
       services: 'Services',
       cover: 'Project cover',
-      results: 'Key results',
+      results: 'Key figures',
       projection: 'Projection from a concept project. Not a measured result.',
       summary: 'Summary',
       onThisPage: 'On this page',
@@ -80,6 +82,7 @@ export const workCopy: Localized<WorkCopy> = {
       screens: 'Selected screens',
       clientWords: 'Client words',
       portrait: 'Portrait of {name}',
+      awards: { tag: 'Studio recognition', heading: 'Designed by an award-winning studio.' },
       next: 'Next project',
       all: 'All case studies',
       closer: 'Let’s talk about your product.',
@@ -101,7 +104,7 @@ export const workCopy: Localized<WorkCopy> = {
       },
       tag: 'Trabajo',
       heading: 'Casos de estudio',
-      lede: 'delbueno™ Studio ha publicado {total} casos de estudio en seguridad cloud, fintech, proptech, software de servicio en campo, aviación privada, retail, e-commerce y automotriz. Cada uno cuenta el problema, lo que diseñamos y construimos, y el resultado, desde un aumento de 42% en la satisfacción hasta un onboarding que pasó de 62% a 91% de finalización.',
+      lede: 'delbueno™ Studio ha publicado {total} casos de estudio en seguridad cloud y de redes, software de salud, fintech, proptech, software de servicio en campo, aviación privada, retail, e-commerce y automotriz. Cada uno cuenta el problema, lo que diseñamos y construimos, y el resultado, desde un aumento de 42% en la satisfacción hasta un onboarding que pasó de 62% a 91% de finalización.',
       factCases: 'Casos de estudio',
       factYears: 'Años',
       years: 'De {from} a {to}',
@@ -119,7 +122,7 @@ export const workCopy: Localized<WorkCopy> = {
       yearConcept: 'Año, concepto',
       services: 'Servicios',
       cover: 'Portada del proyecto',
-      results: 'Resultados clave',
+      results: 'Cifras clave',
       projection: 'Proyección de un proyecto conceptual. No es un resultado medido.',
       summary: 'Resumen',
       onThisPage: 'En esta página',
@@ -127,6 +130,7 @@ export const workCopy: Localized<WorkCopy> = {
       screens: 'Pantallas seleccionadas',
       clientWords: 'Lo que dice el cliente',
       portrait: 'Retrato de {name}',
+      awards: { tag: 'Reconocimientos del estudio', heading: 'Diseñado por un estudio premiado.' },
       next: 'Siguiente proyecto',
       all: 'Todos los casos de estudio',
       closer: 'Hablemos de tu producto.',

@@ -27,7 +27,7 @@ gallery:
   - src: "../../assets/work/shay/Web-comercio-1-2.jpg"
     alt: "Shay merchant website sections showing key features, a customer activity chart, pricing plans and testimonials"
 year: 2026
-order: 5
+order: 9
 legacyPath: "/shay-mobile-app/"
 ---
 

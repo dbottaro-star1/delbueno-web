@@ -523,6 +523,24 @@
   font-size: 0.9375rem;
 }
 
+/* ---------- studio awards ---------- */
+.cs-aw {
+  padding-block: clamp(64px, 9vw, 140px);
+  border-top: 1px solid var(--line);
+}
+
+.cs-aw__h {
+  max-width: 14em;
+  margin-top: clamp(18px, 2vw, 28px);
+  font: 800 clamp(1.8rem, 1.2rem + 2.6vw, 3.75rem) / 1 var(--display);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.cs-aw .cs-aw__row {
+  margin-top: clamp(32px, 4vw, 60px);
+}
+
 /* ---------- next project ---------- */
 .cs-next {
   border-top: 1px solid var(--line);
@@ -540,7 +558,13 @@
   justify-content: space-between;
   gap: 24px;
   margin-top: clamp(20px, 3vw, 40px);
-  font: 800 clamp(3rem, 12.5vw, 14rem) / 0.9 var(--display);
+  /* --len is the number of letters: a long name shrinks to fit its line instead of breaking in two. */
+  font: 800
+    min(
+      clamp(3rem, 12.5vw, 14rem),
+      calc((min(100vw, var(--max)) - 2 * var(--pad) - 24px - clamp(48px, 7vw, 112px)) / var(--len, 8) / 0.98)
+    ) /
+    0.9 var(--display);
   letter-spacing: -0.055em;
   overflow-wrap: anywhere;
 }

@@ -24,7 +24,7 @@ gallery:
   - src: "../../assets/work/buzz-bunny/Buzz-Desktop-1.png"
     alt: "Portada del sitio de Buzz Bunny con el titular Where would you invest if you could predict the future y un teléfono que muestra las acciones con mayores alzas"
 year: 2025
-order: 3
+order: 7
 ---
 
 ## Resumen

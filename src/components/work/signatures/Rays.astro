@@ -1,0 +1,33 @@
+---
+/** The rays of the logo open into the gauge used across the product. */
+const rays = Array.from({ length: 60 }, (_, i) => i * 6);
+const petals = Array.from({ length: 10 }, (_, i) => i * 36 + 18);
+---
+
+<svg viewBox="0 0 620 620">
+  <g data-gauge>
+    {rays.map((a) => (
+      <line
+        data-ray
+        x1="310"
+        x2="310"
+        y1="18"
+        y2="86"
+        stroke="var(--brand-accent)"
+        stroke-width="11"
+        stroke-linecap="round"
+        transform={`rotate(${a} 310 310)`}
+      ></line>
+    ))}
+  </g>
+  <circle cx="310" cy="310" r="178" fill="#fff"></circle>
+  <g data-mark>
+    {petals.map((a) => (
+      <path
+        d="M291 196a4 4 0 0 1 4-5a122 122 0 0 1 30 0a4 4 0 0 1 4 5l-7 52a66 66 0 0 0-24 0z"
+        fill="#2826b9"
+        transform={`rotate(${a} 310 310)`}
+      ></path>
+    ))}
+  </g>
+</svg>

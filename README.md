@@ -161,7 +161,10 @@ Spanish translation of a post: add the Spanish slug to `POST_SLUGS` in `src/i18n
 `src/content/journal-es/<spanish-slug>.md` (see Journal under Languages). Spanish titles are 60 characters or fewer
 (`seoTitle` when the headline is longer) and descriptions 140 to 155, enforced by `check:seo`.
 
-Case study: add `src/content/work/<slug>.md` with the fields in `src/content.config.ts`. Set `draft: true` to hide it.
+Case study: add `src/content/work/<slug>.md` with the fields in `src/content.config.ts`. Name it `_<slug>.md` (and its images `src/assets/work/_<slug>/`) while it
+is unreleased: `npm run dev` shows it, builds skip it and git ignores it, because this repository is public. Set `draft: true`
+to hide a case study that was already published. `theme`, `signature` and `story` are optional and add the animated client
+band and the scroll-driven screens.
 
 A file name that starts with `_` is ignored by both collections.
 

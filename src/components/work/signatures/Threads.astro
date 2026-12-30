@@ -1,0 +1,55 @@
+---
+/** Every post hangs from the hour it goes out, and only leaves once a person approves it. */
+const posts = [
+  { x: 60, drop: 70, a: '#f6d9b8', b: '#b9702c' },
+  { x: 166, drop: 190, a: '#c9d4d6', b: '#3d4a4f' },
+  { x: 272, drop: 110, a: '#e79a6a', b: '#7a2d14' },
+  { x: 378, drop: 250, a: '#d9cdfb', b: '#7c3bd8' },
+  { x: 484, drop: 60, a: '#d8c6a6', b: '#6b5a3c' },
+  { x: 590, drop: 170, a: '#f1b48b', b: '#a5481f' },
+];
+---
+
+<svg viewBox="0 0 650 460">
+  <defs>
+    {posts.map((p, i) => (
+      <linearGradient id={`sg-post-${i}`} x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color={p.a}></stop>
+        <stop offset="1" stop-color={p.b}></stop>
+      </linearGradient>
+    ))}
+  </defs>
+  <line
+    data-rail
+    x1="0"
+    x2="650"
+    y1="30"
+    y2="30"
+    stroke="#fff"
+    stroke-width="4"
+    pathLength="1"
+    stroke-dasharray="1"
+  ></line>
+  {posts.map((p, i) => (
+    <g data-post data-origin={`${p.x} 30`}>
+      <g data-sway>
+        <line x1={p.x} x2={p.x} y1="30" y2={30 + p.drop} stroke="var(--brand-soft)" stroke-width="3"></line>
+        <circle cx={p.x} cy="30" r="10" fill="#fff"></circle>
+        <rect x={p.x - 44} y={30 + p.drop} width="88" height="116" rx="16" fill={`url(#sg-post-${i})`}></rect>
+        <rect x={p.x - 30} y={30 + p.drop + 78} width="52" height="7" rx="3.5" fill="#fff"></rect>
+        <rect x={p.x - 30} y={30 + p.drop + 92} width="34" height="7" rx="3.5" fill="#fff" opacity="0.7"></rect>
+        <g data-check>
+          <circle cx={p.x + 36} cy={30 + p.drop + 8} r="19" fill="var(--brand-accent)"></circle>
+          <path
+            d={`M${p.x + 28} ${30 + p.drop + 9}l6 6l11-12`}
+            fill="none"
+            stroke="#1d0a8f"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </g>
+      </g>
+    </g>
+  ))}
+</svg>
